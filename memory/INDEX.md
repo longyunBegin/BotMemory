@@ -28,6 +28,7 @@
 | AGLT / Agility Robotics | `memory/themes/aglt-agility-robotics.md` |
 | ASTS / AST SpaceMobile | `memory/themes/asts-spacemobile.md` |
 | NBIS / Nebius Group | `memory/themes/nbis-nebius.md` |
+| Leopold Aschenbrenner / Situational Awareness LP | `memory/themes/leopold-aschenbrenner.md` |
 | AXTI / AXT | `memory/themes/axti-axt.md` |
 | MU / Micron 美光 | `memory/themes/micron.md` |
 | Anthropic / ANT IPO | `memory/themes/anthropic-ipo.md` |
