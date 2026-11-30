@@ -38,3 +38,7 @@
 ## 2026-11-30 发给渠道的邮件草稿（未确认已发送）
 
 - (2026-11-30，Muse) 用户让助理起草一封发给 PayTabs 渠道的邮件，问 PayTabs 是否提供类似 Stripe.js 的 Apple Pay 前端组件/JS SDK（Direct API、AED 交易），以处理 Apple Pay 按钮、商户验证与 token 生成；草稿已交付，未确认已发送。草稿用 PayTabs profile ID 106600，主题前缀为 "106600-DEEPLINK SOFTWARE DEVELOPMENT - PCI DSS SAQ D requirement on PT2 Own Form - Apple Pay Frontend Component Request"。〔引用：`memory/agents/muse/2026-11-30.md`〕
+
+## 2026-11-30 给客户的表述（已优化定版，中英）
+
+- (2026-11-30，Muse) 给客户的表述已优化定版（中英）：前端用 Apple 官方标准方案而非 PayTabs 私有组件、按 Apple 规范实现按钮/商户验证/token 后交 PayTabs 扣款；若用 PayTabs 托管页则该流程已由 PayTabs 集成、无需另行开发。〔引用：`memory/agents/muse/2026-11-30.md`〕
