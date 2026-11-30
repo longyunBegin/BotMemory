@@ -34,6 +34,8 @@
 | Anthropic / ANT IPO | `memory/themes/anthropic-ipo.md` |
 | 腾讯智囊团 ExpertHub 入驻审核 | `memory/themes/experthub.md` |
 | 太空频谱稀缺地产 | `memory/themes/spectrum-scarce-real-estate.md` |
+| PayTabs Apple Pay 自建收银台对接 | `memory/themes/paytabs-apple-pay.md` |
+| Telegram 团队规模与外包 | `memory/themes/telegram.md` |
 
 首次批量分类：2026-09-13
 
