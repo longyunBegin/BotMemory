@@ -42,3 +42,19 @@
 ## 2026-11-30 给客户的表述（已优化定版，中英）
 
 - (2026-11-30，Muse) 给客户的表述已优化定版（中英）：前端用 Apple 官方标准方案而非 PayTabs 私有组件、按 Apple 规范实现按钮/商户验证/token 后交 PayTabs 扣款；若用 PayTabs 托管页则该流程已由 PayTabs 集成、无需另行开发。〔引用：`memory/agents/muse/2026-11-30.md`〕
+
+## 2026-12-01 SAQ D 定稿表述 + 控制台限制
+
+- (2026-12-01，Muse) HAIPAY 自建收银台经 PayTabs Direct API 接 Apple Pay：用户授权后 Apple 生成加密 Token，前端拿到后经后端传给 PayTabs 解密扣款；PayTabs 只给收 Token 接口，前端组件须按 Apple 标准自建；Own Form 最低须 PCI DSS SAQ D，卡号经自有服务器转发、不存不记日志。用户 2026-12-01 确认该表述无误。〔引用：`memory/agents/muse/2026-12-01.md`〕
+- (2026-12-01，Muse) PayTabs 控制台不能自助改 PCI 级别或 IP 白名单：SAQ D 不是控制台开关（须完成问卷、季度 ASV 扫描、提交 Attestation of Compliance）；降级须改集成方式（托管页或 Managed Form）；改白名单出口 IP 须经 account manager 或 customercare@paytabs.com。〔引用：同上〕
+
+## 2026-12-01 托管 Apple Pay 路线
+
+- (2026-12-01，Muse) 后端调 `/payment/request` 只传订单信息（不传 apple_pay_token 与卡号），PayTabs 返回 redirect_url，用户跳到 PayTabs 支付页、Apple Pay 按钮出现，PayTabs 处理商户验证、token 捕获、解密与扣款；付完跳回 return_url、后端经 Callback/IPN 获知；须先在 PayTabs profile 启用 Apple Pay，可传 `"payment_methods": ["applepay"]` 只显示 Apple Pay；仅 Safari + Apple 设备可用，iFrame 模式不支持。〔引用：`memory/agents/muse/2026-12-01.md`〕
+
+## 2026-12-01 IP 白名单邮件与工单 337113（ASV 扫描，未定）
+
+- (2026-12-01，Muse) IP 白名单邮件草稿已交付（用户索取、未确认已发送）：请 PayTabs 把 HAIPAY 服务器出口 IP 8.212.61.52 加白（profile 106600，DEEPLINK SOFTWARE DEVELOPMENT），只新增、不删已有白名单 IP，并请教 SAQ D 合规流程。〔引用：`memory/agents/muse/2026-12-01.md`〕
+- (2026-12-01，Muse) 工单 337113：客服 Bassel Alsayegh 要求提供出口 IP 8.212.61.52 的扫描文件后才给加白；工单标记 pending，48 小时无回复自动关闭。截图无时间戳，按用户 2026-12-01 16:35（北京时间）发截图估算，48 小时最晚约至 2026-12-03 16:35，实际可能更早。术语更正：邮件里写的是「AVS」，PCI 正式说法是 ASV（Approved Scanning Vendor，PCI SSC 认可的扫描厂商）；必须用上榜 ASV 出的通过报告，自己用免费工具扫的不算。原因：该 IP 加白后即进入 Own Form 收卡的 PCI 范围，PayTabs 需先确认该服务器干净、合规。〔引用：同上〕
+- (2026-12-01，Muse) ASV 价格核实（2026-12-01 网页检索）：Clone Systems（PCI SSC 认可 ASV）公开价 185 美元/年/1 个 IP，包季度扫描、免费重扫与 Attestation of Scan Compliance，当天可开始扫；转售渠道 pcicompliance.com Starter 149 美元/年/1 个 IP，扫描同样由 Clone Systems 执行、含 4 次季度扫描与无限重扫，付款前须在 PCI SSC 的 ASV 名单上核对执行方确为 Clone Systems；对比 SecurityMetrics 单独扫描约 150 美元/年/目标，Qualys 第三方报价约 995 美元/IP/年。服务器干净约 1–2 天可出通过报告，扫出高危漏洞需先修再重扫。〔引用：同上〕
+- (2026-12-01，Muse) 保活邮件草稿已备好并于 2026-12-01 18:39 左右交付用户确认（尚未发送给 PayTabs，待用户点头）：Subject「Re: Ticket 337113 – ASV Scan for IP 8.212.61.52 (Profile 106600)」，正文称正在经 PCI SSC 认可 ASV 安排扫描、通过报告就绪即发，并请 PayTabs 确认两点——单 IP 通过报告是否足以加白、此次加白适用于测试 profile、生产 profile 还是两者，同时重申只新增该 IP、不删除已有白名单 IP。注意：回信能重置 48 小时倒计时只是按工单常规理解，PayTabs 未明文承诺，不得当作保证。截至 19:45 用户仍未回复保活邮件的选项，ASV 厂商未定、未下单付款。用户同日向内部人员询问：之前申请 PayTabs PCI 时有没有填过生产端出口 IP、测试环境 PCI 模式下发现有 IP 限制；尚无内部答复记录；8.212.61.52 究竟是测试还是生产出口 IP、公司此前用过哪家 ASV，均未确认（续费可能比新开便宜）。〔引用：同上〕

@@ -11,3 +11,5 @@
 | eth-yan-jiu-kan-ban | ETH 研究看板 | web_static | 2026-11-15 | 2026-12-01 | v18 | Muse | 在用 |
 | btc-yan-jiu-kan-ban | BTC 研究看板 | web_static | 2026-11-15 | 2026-12-01 | v17 | Muse | 在用 |
 | zhi-nang-tuan-experthub-shen-qing-zi-liao-yang-li | 智囊团 ExpertHub 申请资料样例 | web_static | 2026-11-20 | 2026-11-20 | v1 | Muse | 在用 |
+| sivers-q3-dian-hua-hui-shen-du-jie-du | Sivers Q3 电话会深度解读 | web_static | 2026-12-01 | 2026-12-01 | v1 | Muse | 在用 |
+| passkey-chong-tu-xiang-jie | Passkey 冲突详解 | web_static | 2026-12-01 | 2026-12-01 | v1 | Muse | 在用 |
