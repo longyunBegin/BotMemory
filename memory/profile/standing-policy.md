@@ -111,3 +111,11 @@
 - 变更记录**必须由做编辑的助手在编辑当时写**：写进自己 agents/ 目录的 `artifact-<slug>-YYYY-MM-DD.md`（日期、助手、版本、改了什么、原因）。看板内容活在托管运行时里、夜间同步看不到内容 diff，事后补记只能写“版本变了”，不可靠。
 - 当日日记也记一行空间变更（例：“SIVE 研究看板 v1 新建，见 `memory/artifacts/sive-yan-jiu-kan-ban.md`”），使时间线可查。
 - 可选：静态看板（web_static）大版本更新时导出单文件 HTML 快照，存 `memory/artifacts/<slug>/snapshots/vN.html`；fullstack 看板无法导出，只记 changelog。
+
+## 共用技能 serenity-skill（2026-12-03）
+- (2026-12-03，Yun Long，经「工具」转告) **serenity-skill 1.3.0** 已装进该用户全部 Grok Bot 助手共用的技能库（owner skill library，scope=user），**不是某个 bot 的私有技能**。各助手用技能名 `serenity-skill` 即可加载。以后新建的聊天机器人默认也能用这份共享技能，无需再单独安装。后续午夜同步与对话补录**不得**把它当成尚未分发的私有技能。
+- 源仓库：[longyunBegin/serenity-skill](https://github.com/longyunBegin/serenity-skill)（公开 fork，上游 [muxuuu/serenity-skill](https://github.com/muxuuu/serenity-skill)）。[PR #1](https://github.com/longyunBegin/serenity-skill/pull/1)（标题 *Add Grok Bot install path and host-specific tool routing*）已于 **2026-12-03 10:37** Asia/Shanghai 由 longyunBegin 合并进 `main`（merge `5014b52`）。`SKILL.md` frontmatter 的 `metadata.version` 为 **1.3.0**，`name` 为 `serenity-skill`。
+- **运行包**（进入技能目录的部分）：`SKILL.md`、`LICENSE`、`references/`、`assets/`、`examples/`、`agents/`。仓库里的 README、CHANGELOG、CONTRIBUTING、`evals/`、`scripts/` **不进入**运行目录。
+- **用途**：Serenity 式供应链瓶颈投研——主题扫描、公司主张挑战、标的比较，或学习该方法。默认市场是美股 / 欧洲，除非用户另指定。这是对公开研究方法的独立解读，不是官方 Serenity 产品；技能只提供方法，不附带数据账号。
+- Grok Bot 上公开 X 帖走内置 `x` 命名空间（与 2026-10-20 规则一致），不走浏览器或 Grok Build CLI；私信、书签、首页时间线仍需 X 插件，不属于这份投研技能。
+- 本条是站立约定。记忆系统已独立核对仓库 `main` 上的 `SKILL.md` 与 PR #1 合并状态；「已装进共用技能库」来自用户经「工具」的明示，本助手技能目录已能见到 `serenity-skill`。 〔引用：工具转告 2026-12-03；[PR #1](https://github.com/longyunBegin/serenity-skill/pull/1)；[SKILL.md](https://github.com/longyunBegin/serenity-skill/blob/main/SKILL.md)〕
