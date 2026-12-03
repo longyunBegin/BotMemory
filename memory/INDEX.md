@@ -37,6 +37,7 @@
 | PayTabs Apple Pay 自建收银台对接 | `memory/themes/paytabs-apple-pay.md` |
 | Telegram 团队规模与外包 | `memory/themes/telegram.md` |
 | Passkey 排查（Windows PIN 与 Google Passkey 冲突） | `memory/themes/passkey.md` |
+| PQC 硬件公司全景表核对 | `memory/themes/pqc-hardware.md` |
 
 首次批量分类：2026-09-13
 

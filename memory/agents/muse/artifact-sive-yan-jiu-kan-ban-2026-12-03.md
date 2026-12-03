@@ -7,3 +7,11 @@
 - 验证记录新增：Redeye 12-02 发布 Q3 点评《Sivers Semiconductors (Q3 Review): From Pipeline Build to Conversion》，下调 2026–2028 年盈利预测，估值基准仅小幅下调（具体目标价未公开，不得填数）；Q3 实绩营收 30.8m SEK（Redeye 预期 58.4m）、调整后 EBITDA -49.5m SEK（预期 -20.7m）为 11-30 报告已披露内容。DI 评论文章条目原样保留，未重复新增（作者观点，未见 FI 立案公告）。
 - 未入库：公司官网 12-01 至 12-02 无新公告，无新订单、客户、产能、人事进展；Schulz Duggan Substack SELL 评级与目标价 SEK 7.80 为付费墙后独立博主观点、不可核验，不入库；TradeDesk.dk「分析师平均目标价 7.70 kr」聚合口径不明，不入库；无激光器良率新数据。
 - 构建回执：编辑 verification_status 为 SUCCEEDED；源码核对：页头数据截至 chip 与页脚均为 2026-12-02，KPI 与最新动态为 12-02 数据，上一交易日动态为更正后的 12-01（13.30 / +5.89% / 20,212,539），FI 条目（8.25%，五家明细与合计 4.51% 经算术核对）与 Redeye 条目（无目标价数字）已写入，模型表、客户线、情景切换脚本未触碰。版本号说明：页面正文无版本字符串，v18→v19 为版本元数据。
+
+## 日间编辑：v23 → v24（Jabil 线补记 CWDM4 与 NPO 探索，2026-12-03 14:19 CST 前后）
+
+- 编辑者：Muse；用户批准：「记进去，标注为电话会口径、探索阶段」；编辑前 live 版本 v23，编辑后 v24；构建回执 verification_status 为 SUCCEEDED（见 `~/memory/2026-12-04.md` 凌晨补记）。
+- 改了什么：Jabil 线新增一条——Jabil 除 1.6T LRO 外还在探索 CWDM4 与 NPO 两类产品，标注为电话会口径、探索阶段（不是订单）；并注明官方 Q3 新闻稿未提及这句。补充说明：CWDM4 本为 Sivers 已有产品（FR4 CWDM DFB，400G 可插拔）、NPO 侧用 200mW 激光器送样。
+- 原因：Serenity 电话会后帖子称 'Jabil is now exploring CWDM4 and NPO products with Sivers'，用户要求记入看板。
+- 未动：Jabil 1.6T 时间表（12 月 beta、2027 年一季度认证、二季度末首批生产订单）与全部模型数字未动。
+- 版本缺口：本次编辑开始时 live 版本已是 v23，而当日 06:00 刷新只到 v19；中间 v20–v23 由何次编辑产生，本仓库无变更记录，事后无法补记内容，只能记版本变了，备查。
