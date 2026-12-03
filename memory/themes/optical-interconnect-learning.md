@@ -668,3 +668,6 @@
 
 ## 2026-12-02 日记补记精编（Muse；$115B 口径更正）
 - (2026-12-02，Muse) **更正 $115B 口径：** 电话会与财报材料中的约 1150 亿美元是 Marvell + Lumentum 合并后 FY2031 预计合并收入（含约 110 亿美元收入协同），不是收购对价；此前日报中将其表述为收购规模不准确，后续引用按合并收入口径。〔引用：`memory/agents/muse/2026-12-02.md`〕
+
+## 2026-12-04 对话补录 / 覆盖 12/03
+- (Ayar Labs 与联发科在台积电 COUPE 完成光引擎 tape-out，不是出货或 Sivers 订单) 12 月 2 日 [官方新闻稿](https://ayarlabs.com/news/ayar-labs-and-mediatek-collaborate-to-tape-out-portfolio-of-optical-engines-on-tsmcs-coupe-platform/) 宣布：双方联合开发的一组光引擎已在台积电 COUPE 平台完成 tape-out（设计定稿并送去流片），公司把这写成迈向把第一批评估用硅片交给客户的重要节点，**不是出货，也不是量产订单**。产品做在同一条面向大规模制造的平台上，覆盖两代 OCI-MSA，并包括单波长 200 Gbps（PAM4、粗波分复用，对齐 IEEE P802.3dj）的版本，用来对应 NPO 和 CPO 等不同路径。COUPE 把电芯片和光芯片混合键合。联发科联席 COO 兼 CFO David Ku 写「有明确的商业规模量产路径」，是路线图表述，稿子没有量产或收入时间表；联发科本来就是 Ayar 的战略投资方之一。**稿子没有点名激光供应商，也没有点评估客户。** 不能写成 Sivers 拿到订单，或把共封装光学的放量提前。能核对的是：这条台积电 COUPE 路径已经从演示走到了送客户评估硅片之前的流片节点。 〔引用：`memory/episodes/2026-12-04-transcript-catchup.md` E；[@AyarLabs](https://x.com/AyarLabs/status/2128233015856001053)〕

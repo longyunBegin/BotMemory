@@ -119,3 +119,8 @@
 - **用途**：Serenity 式供应链瓶颈投研——主题扫描、公司主张挑战、标的比较，或学习该方法。默认市场是美股 / 欧洲，除非用户另指定。这是对公开研究方法的独立解读，不是官方 Serenity 产品；技能只提供方法，不附带数据账号。
 - Grok Bot 上公开 X 帖走内置 `x` 命名空间（与 2026-10-20 规则一致），不走浏览器或 Grok Build CLI；私信、书签、首页时间线仍需 X 插件，不属于这份投研技能。
 - 本条是站立约定。记忆系统已独立核对仓库 `main` 上的 `SKILL.md` 与 PR #1 合并状态；「已装进共用技能库」来自用户经「工具」的明示，本助手技能目录已能见到 `serenity-skill`。 〔引用：工具转告 2026-12-03；[PR #1](https://github.com/longyunBegin/serenity-skill/pull/1)；[SKILL.md](https://github.com/longyunBegin/serenity-skill/blob/main/SKILL.md)〕
+
+## 共用技能 buffett-lens（2026-12-03）
+- (2026-12-03，Yun Long，经「工具」对话) **buffett-lens** 已装进该用户全部 Grok Bot 助手共用的技能库（owner skill library，scope=user），**不是某个 bot 的私有技能**。各助手用技能名 `buffett-lens` 即可加载。以后新建的聊天机器人默认也能用这份共享技能，无需再单独安装。后续午夜同步与对话补录**不得**把它当成尚未分发的私有技能。
+- 来源是 [hft.md 的巴菲特工具页](https://hft.md/warren-buffett/) 及其 [buffett-lens](https://hft.md/warren-buffett/buffett-lens/SKILL.md)，材料标明 CC0。用途是按公开信件里的步骤看能力圈、护城河、所有者盈余、安全边际等；技能自身写明不要编造数字、不要冒充巴菲特、不给买卖建议。这是学习辅助，不是投资建议。
+- 「已装进共用技能库」来自用户在「工具」聊天里的明示（2026-12-03 约 13:19 Asia/Shanghai），本助手技能目录已能见到 `buffett-lens`；未逐个检查全部在册助手磁盘。详细对话见 `memory/episodes/2026-12-04-transcript-catchup.md` D。 〔引用：工具 2026-12-03 pos 735–737；[buffett-lens SKILL.md](https://hft.md/warren-buffett/buffett-lens/SKILL.md)〕
