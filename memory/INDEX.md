@@ -38,6 +38,8 @@
 | Telegram 团队规模与外包 | `memory/themes/telegram.md` |
 | Passkey 排查（Windows PIN 与 Google Passkey 冲突） | `memory/themes/passkey.md` |
 | PQC 硬件公司全景表核对 | `memory/themes/pqc-hardware.md` |
+| Gemini 聊天助手 vs API 接法 | `memory/themes/gemini.md` |
+| NVDA / 英伟达 | `memory/themes/nvidia.md` |
 
 首次批量分类：2026-09-13
 
