@@ -886,5 +886,8 @@ Serenity 自己抓的最重要更新：**Innolight 渠道核实明确 70–200mW
 - (2026-12-03，Muse) 瓶颈估值时点疑问与框架：用户问 Serenity 看瓶颈、很多量要等瓶颈真正卡脖子时才起来、时点很难预测怎么办；助理框架已落进 `references/bottleneck-valuation.md`——不预测时间、预测条件（认证、产能/良率、书面订单、上游卡点松紧）；三档情景 + 主观概率；反推现价已隐含的假设；估值拆两段（现有业务+现金底价 + 瓶颈兑现的期权价值）；跟踪先行指标（交期、抢产能/预付款、认证进度、上游价格、同行扩产成败）而非股价。〔引用：同上〕
 - (2026-12-03，Muse) 上游核查与安装：上游 `muxuuu/serenity-skill` 最新仍为 fork 时的 `193e409`，无新提交可同步；fork 相对上游 ahead 12、behind 0，现行版本为 1.3.0（PR #1 合并 `5014b52`，Grok Bot 安装路径与 host 工具路由）。用户下令安装后，已从主分支克隆并装到 `~/workspace/custom-skills/serenity-skill/`（v1.3.0），validator 校验通过。`x_post_fetch` / `custom.x_thread` 仍未安装，X 帖子全文抓取暂走 trackserenity 归档兜底。〔引用：同上〕
 
+## 2026-12-06 日记精编（Muse；12-04 帖子批次：CEO 买入 + CW 产能变量 + 紧缺分层）
+- (2026-12-06，Muse) 12 月 4 日帖子批次（12-06 当日简报转述）：一是 Sivers CEO Vickram 12 月 3 日买入 463,930 股（约 59.6 万美元，均价 1.28 美元），12 月 4 日披露，7 月那轮之后最大的一笔内部人买入；二是剑桥科技抢 CW 激光产能（20% 入股苏州鼎信、估值 11.4 亿美元，鼎信承诺 2027 年供 1 亿只 CW DFB；与 Casela 供货协议 2027 年 +50%、2028 年 +66.7%）；三是 CW 紧缺度：70mW 已见缓解、100mW 很紧、200mW 极度紧缺，2028 年 70mW 可能随中国产能上线而商品化，2027 年是执行窗口。实质内容与核对见 sive-investment 与光互连主题。〔引用：`memory/agents/muse/2026-12-06.md`；交叉 `memory/themes/sive-investment.md`、`memory/themes/optical-interconnect-learning.md`〕
+
 ## 2026-12-09 对话补录 / 覆盖 12/08
 - (Research：r/siverssemiconductors 公开快照) 近一周社区主线是短仓/ETF 流水/二手产业新闻，不是新的官方 IR 或具名量产订单；GF 相关帖在 11 月下旬，与旧采访同一条线。详细条目与链接见 `memory/episodes/2026-12-09-transcript-catchup.md` B3；FI 数字以官方页为准，不把社区转述写成新披露。 〔引用：同上；Research pos **1008、1010**〕
