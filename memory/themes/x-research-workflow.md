@@ -189,3 +189,7 @@
 - (2026-10-05，X内容产出) 缺三批例程（连续 **10/2–10/5**）；仅 23:10 纳指盘中特稿（见 `x-content-output` 2026-10-05）。Following digest 仍缺（连续 **9/24–10/5**）。
 - (2026-10-05，助手) 新建空助手「**新想法**」（`bd5520eb…`，10/5 23:26 创建，无 memory/对话内容）——暂无可入库。
 - (2026-10-05，工具) 仍禁 Grok Build；X MCP 余额 $0（特稿自述未调用）；Jev 用于特稿质检（overall 2.92）。
+
+## 2026-12-09 对话补录 / 覆盖 12/08
+- (Research 接入 Monid) 用户贴 [monid-ai/monid](https://github.com/monid-ai/monid)，选择「装上并连接」；助手说明：一个入口调多家接口，`discover`/`inspect` 免费、`run` 才计费；常用网页搜索与 X 公开读帖仍优先内置，Monid 补 enrichment / 结构化抓取等缺口。同窗稍后 Reddit 扫描时又称「Monid 工作区还在开通」——两句并列，不调和。 〔引用：`memory/episodes/2026-12-09-transcript-catchup.md` B2；Research pos **988–1000、1003**〕
+- (ft1hoj 不宜当研究信源) 人事传闻账号公开可打分样本命中很少、有改口；简介含预约汇报/Telegram 取向。详细对照见补录 B1，不写入投资结论。 〔引用：同上 B1；Research pos **982–986**〕

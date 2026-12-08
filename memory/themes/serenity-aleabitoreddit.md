@@ -885,3 +885,6 @@ Serenity 自己抓的最重要更新：**Innolight 渠道核实明确 70–200mW
 - (2026-12-03，Muse) 优化至 1.2.0 并推送：按用户下令的 8 项优化方向改 fork、经 GitHub API 逐文件提交共 10 个文件，主分支升至 1.2.0，仓库自带 `scripts/validate_skill.py` 校验通过。内容：默认市场改为美股/欧洲、优先非大陆一手源、X 链接先走 `custom.x_thread`/`x_post_fetch` 取全文；新增 `references/bottleneck-valuation.md`；美股小市值检查（现金跑道、稀释、流动性、保证金、重述）与瑞典/法兰克福一节；Serenity 纠错清单；中文单位、只讲重点、不给单点目标价。examples 两篇旧案例（2026-09-14 口径）未换新，换 MRVL Q3 FY2027 案例未获用户确认、未执行。〔引用：同上〕
 - (2026-12-03，Muse) 瓶颈估值时点疑问与框架：用户问 Serenity 看瓶颈、很多量要等瓶颈真正卡脖子时才起来、时点很难预测怎么办；助理框架已落进 `references/bottleneck-valuation.md`——不预测时间、预测条件（认证、产能/良率、书面订单、上游卡点松紧）；三档情景 + 主观概率；反推现价已隐含的假设；估值拆两段（现有业务+现金底价 + 瓶颈兑现的期权价值）；跟踪先行指标（交期、抢产能/预付款、认证进度、上游价格、同行扩产成败）而非股价。〔引用：同上〕
 - (2026-12-03，Muse) 上游核查与安装：上游 `muxuuu/serenity-skill` 最新仍为 fork 时的 `193e409`，无新提交可同步；fork 相对上游 ahead 12、behind 0，现行版本为 1.3.0（PR #1 合并 `5014b52`，Grok Bot 安装路径与 host 工具路由）。用户下令安装后，已从主分支克隆并装到 `~/workspace/custom-skills/serenity-skill/`（v1.3.0），validator 校验通过。`x_post_fetch` / `custom.x_thread` 仍未安装，X 帖子全文抓取暂走 trackserenity 归档兜底。〔引用：同上〕
+
+## 2026-12-09 对话补录 / 覆盖 12/08
+- (Research：r/siverssemiconductors 公开快照) 近一周社区主线是短仓/ETF 流水/二手产业新闻，不是新的官方 IR 或具名量产订单；GF 相关帖在 11 月下旬，与旧采访同一条线。详细条目与链接见 `memory/episodes/2026-12-09-transcript-catchup.md` B3；FI 数字以官方页为准，不把社区转述写成新披露。 〔引用：同上；Research pos **1008、1010**〕
