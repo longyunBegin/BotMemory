@@ -4,8 +4,8 @@
 - 名称：MRVL 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-10
-- 当前版本：v21
+- 最后更新：2026-12-11
+- 当前版本：v22
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -35,3 +35,4 @@
 - 2026-12-08，Muse，v18 → v19 每日刷新：最新价 $146.71（12-07 收盘，-3.42%）；Lumentum 隐含价值 $660.20；验证记录新增 12-07 UBS 活动（2027 年展望上调 $40 亿来自互连与网络、scale-up 2027 年内达 $10 亿年化 run rate、目标 2027 年内完成交易）与 RBC Outperform；验证点新增 HSR 等待期 2026-12-21 结束（待核实）。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-08.md。
 - 2026-12-09，Muse，v19 → v20 每日刷新：最新价 $146.79（12-08 收盘，+0.05%）；Lumentum 隐含价值 $660.56、折价约 15.6%；新增 AEC 有源电缆产品线（12-08 官网发布，2027 年 Q1 全面上市）与 Bloomberg Intelligence 下调 neocloud 资本开支预测约 40% 至 $7,548 亿；HSR 等待期 2026-12-21 结束的「待核实」标注已去掉（S-4）。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-09.md。
 - 2026-12-10，Muse，v20 → v21 每日刷新：最新价 $153.88（12-09 收盘，+4.83%）；Lumentum 隐含价值 $692.46、折价约 15.9%；验证记录新增 CEO Matt Murphy 12-09 为 Lumentum 交易辩护（Benzinga）与美联储加息 25bp 至 4.00–4.25%；同日纠正页脚补「页面版本 v21。」标识。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-10.md。
+- 2026-12-11，Muse，v21 → v22 每日刷新：最新价 $145.17（12-10 收盘，-5.66%）；Lumentum 隐含价值 $653.27、折价约 15.4%；验证记录新增 Jefferies 上调 FY28 预期至 220 亿美元以上、目标价 $450→$250；HSR 等待期 2026-12-21 结束不变。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-11.md。

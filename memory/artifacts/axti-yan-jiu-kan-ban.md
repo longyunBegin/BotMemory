@@ -4,8 +4,8 @@
 - 名称：AXTI 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-10
-- 当前版本：v21
+- 最后更新：2026-12-11
+- 当前版本：v22
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -35,3 +35,4 @@
 - 2026-12-08，Muse，v18 → v19 每日刷新：最新价 $33.72（12-07 收盘，-8.12%）；12-07 当日无公司新公告，下跌为板块性；验证记录新增 Citadel 13G 持股结构细节（做市商部门 4.6%）与 Jane Street 6.5%（转述，待核实 EDGAR 原文）；验证点新增 Northland 线上会议 12-16。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-08.md。
 - 2026-12-09，Muse，v19 → v20 每日刷新：最新价 $33.36（12-08 收盘，-1.07%）；验证记录新增董事 Jesse Chen 12-08 Form 144 拟售 3,500 股与 Bloomberg Intelligence 下调 neocloud 资本开支预测约 40% 至 $7,548 亿；12-08 当日无公司新公告。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-09.md。
 - 2026-12-10，Muse，v20 → v21 每日刷新：最新价 $34.62（12-09 收盘，+3.78%）；12-09 无公司新公告，上涨为板块性；新增美联储加息 25bp 至 4.00–4.25% 一行；同日纠正页脚补「页面版本 v21。」标识。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-10.md。
+- 2026-12-11，Muse，v21 → v22 每日刷新：最新价 $32.67（12-10 收盘，-5.63%）；12-10 无公司新公告，下跌为板块性；Northland 会议 12-16 待举行；InP backlog 与现金两数仍待核实、未入库。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-11.md。

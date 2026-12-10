@@ -4,8 +4,8 @@
 - 名称：AAOI 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-10
-- 当前版本：v20
+- 最后更新：2026-12-11
+- 当前版本：v21
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -34,3 +34,4 @@
 - 2026-12-08，Muse，v17 → v18 每日刷新：最新价 $35.45（12-07 收盘，-9.68%）；12-07 当日无公司新公告，下跌为板块性；另源收盘 $35.53/$35.58，板上以 Finnhub 为准。详见 memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-08.md。
 - 2026-12-09，Muse，v18 → v19 每日刷新：最新价 $35.225（12-08 收盘，-0.63%）；验证记录新增 Bloomberg Intelligence 下调 2027–2030 年 neocloud 资本开支预测约 40% 至 $7,548 亿（行业需求预期利空信号）；12-08 当日无公司新公告；同日补正页脚「数据截至」为 2026-12-08。详见 memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-09.md。
 - 2026-12-10，Muse，v19 → v20 每日刷新：最新价 $37.02（12-09 收盘，+5.10%）；验证记录新增 Raymond James 会议已举行（CFO Stefan Murry fireside chat，12-10 Sugar Land 全自动工厂参观列为验证点）与美联储加息 25bp 至 4.00–4.25%（半导体板块普涨）；另修复新增记录长标签的手机端横向溢出。详见 memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-10.md。
+- 2026-12-11，Muse，v20 → v21 每日刷新：最新价 $34.46（12-10 收盘，-6.92%）；Sugar Land 全自动工厂参观 12-10 已举行、无公开纪要，验证点销账；二期供电延迟不变；12-10 无公司新公告，下跌为板块性。详见 memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-11.md。
