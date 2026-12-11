@@ -708,3 +708,6 @@
 ## 2026-12-11 对话补录 / 覆盖 12/10
 - (2026-12-10 21:15+08，光互连 pos **651**) 「今晚有两条公开材料，都没有改写近封装（NPO）和共封装（CPO）的交付时间表。」迈威尔无新官方光学稿，IR 页最新仍是 12/8 有源电缆（AEC），铜缆不是光。格芯 12/9 官方稿：与美国商务部 CHIPS 研发办公室最终协议，五年按里程碑最多 3 亿美元建美国光子技术中心（硅光、新型光学材料、先进封装含 3D 混合键合），约 5 倍能效是目标，无出货年份（12/09 已入库，仅作背景）。〔引用：`memory/episodes/2026-12-11-transcript-catchup.md` B〕
 - (同上，AAOI) 财务和战略负责人 Stefan Murry 在 12/9 Raymond James 对话（[逐字稿](https://stockanalysis.com/stocks/aaoi/transcripts/812488-raymond-james-tmt-and-consumer-conference/)）：约五家客户在不同阶段合作 CPO 或 NPO；按计划 **2027 年更晚**开始交付 CPO/NPO（“which is what we've said for a long time”）；显著收入先说 “in early 2028”，后补 “certainly sometime in 2028”；部分客户新架构所需光器件约为当前架构 **10 倍**；一颗 **400 毫瓦**激光物理尺寸约为硅光所用 **70 毫瓦**激光的 **6 倍**；CPO/NPO 用激光毛利率可到 **60% 以上**，ELSFP 这一层仍高于可插拔；公司目前**不在英伟达生态**。助手结论：与「可插拔先走、超高功率外部光源更后」对齐；不能读成 2027 上半年已放量，**不能写成 Sivers 拿到了这些量**。「框架梳理，非荐股。」同轮检索了博通 FQ4 电话会 CPO 表述，但交付正文未写博通结论。〔引用：同上 B〕
+
+## 2026-12-12 日常同步（记忆系统；TrendForce Q3 代工中的光学）
+- (2026-12-11 10:24+08，@lyAtomic) 已发 [TrendForce Q3 代工份额](https://x.com/lyAtomic/status/2131213535661457443)：台积电份额 74%；第五的 GlobalFoundries 受益于数据中心光链路用硅锗与硅光出货增长；第七的 Tower 称主要 SiGe 与硅光客户签长期锁价锁量协议，收入 +14.4% 至 5.26 亿美元。来源 TrendForce 2026-12-10。不能写成 Sivers 订单。〔引用：`memory/episodes/2026-12-12-midnight-sync.md`〕
