@@ -711,3 +711,7 @@
 
 ## 2026-12-12 日常同步（记忆系统；TrendForce Q3 代工中的光学）
 - (2026-12-11 10:24+08，@lyAtomic) 已发 [TrendForce Q3 代工份额](https://x.com/lyAtomic/status/2131213535661457443)：台积电份额 74%；第五的 GlobalFoundries 受益于数据中心光链路用硅锗与硅光出货增长；第七的 Tower 称主要 SiGe 与硅光客户签长期锁价锁量协议，收入 +14.4% 至 5.26 亿美元。来源 TrendForce 2026-12-10。不能写成 Sivers 订单。〔引用：`memory/episodes/2026-12-12-midnight-sync.md`〕
+
+## 2026-12-12 日记精编（Muse；Ciena DCOM 分析）
+
+- (2026-12-12，Muse) **Ciena DCOM（Lightwave Online 2026-12-11 文章，转述公司/电话会口径，未经第三方核对订单）**：DCOM 以 XGS-PON 光纤架构替代数据中心内铜线以太网带外管理网，最初与 Meta 共同开发；已获第二家大型超大客户首批订单、第三家在实验室认证，收入在爬坡但未披露金额、量级未证实。Ciena 四个数据中心机会中只有 DCOM 今天已有收入，Nitro 有源铜缆、Vesta 200 CPO/NPO、1.6T Coherent Lite 预计 2028 财年才开始贡献；MOFN 第四季度获 20 多个客户，公司预计 2027–2029 年继续增长。XGS-PON 为成熟接入技术，护城河主要在共同开发与认证；DCOM 用 PON 光器件，与 Sivers 的 CW DFB 大功率激光器不直接相关，不应读作 SIVE 利好；价值在于再次确认 scale-up 收入时间表偏向 2028 年前后、2027 年是认证窗口。〔引用：`memory/agents/muse/2026-12-12.md`〕
