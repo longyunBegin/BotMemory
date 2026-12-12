@@ -4,8 +4,8 @@
 - 名称：ETH 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-12
-- 当前版本：v29
+- 最后更新：2026-12-13
+- 当前版本：v30
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -43,3 +43,4 @@
 - 2026-12-10，Muse，v26 → v27 每日刷新：最新市价约 $1,502.73（12-09 22:02 UTC 快照，+5.19%）；12-08 UTC 日收最终值 $1,428.58；回撤 -69.6%、ETH/BTC 0.0301；新增 ETH ETF 12-08 流出 $0.104 亿（连续第 16 日）、质押退出 1,257,714 ETH、Glamsterdam 待 12-10 ACDC 确认、美联储加息 25bp 至 4.00–4.25%；另修复手机端 KPI 卡片横向溢出。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-10.md。
 - 2026-12-11，Muse，v27 → v28 每日刷新：最新市价约 $1,459.85（12-10 22:00 UTC 快照）；12-09 UTC 日收最终值 $1,510.00；回撤 -70.5%、ETH/BTC 0.0308；新增 ETH ETF 12-09 流入 +$0.061 亿（连续 16 日流出终结）、ACDC #193 确认 Glamsterdam 主网 2027-01-26（Lido 推迟请求被否决）、质押退出 1,396,767 ETH（约 24.4 天）；恐惧贪婪 5（极度恐惧连续第 28 日）；同日纠正 ETH/BTC 与恐惧贪婪两数、12 月 ETF 累计单位笔误。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-11.md。
 - 2026-12-12，Muse，v28 → v29 每日刷新：ETH 快照约 $1,444（12-11 约 22:00 UTC），回撤约 -70.79%；ETF 12-10 最终数净流入 +$19.1M、连续第 2 日；质押退出约 1,509,929 ETH（约 26 天）；Glamsterdam 主网目标 2027-01-26 保留，Hoodi 12-15 不变；BitMine 沿用 6,101,827 ETH。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-12.md。
+- 2026-12-13，Muse，v29 → v30 每日刷新：快照约 $1,468（Binance 12-12 21:51 UTC，+1.54%），市值约 $1,784 亿，回撤约 -70.3%，ETH/BTC 约 0.0306，恐惧贪婪 7。ETF 12-11 终值净流出 -$3.0M（ETHA +$42.9M、FETH -$43.0M、Grayscale Mini -$2.9M），当周 -$21.7M，12 月累计 -$255.7M。质押退出约 1,505,306 ETH（约 26 天）、进入约 456,027 ETH（约 8 天）。Glamsterdam Hoodi 计划 12-15 19:12 UTC 激活，主网 2027-01-26 为开发者目标、EF 官方 TBD。BitMine 沿用 6,101,827 ETH。模型/验证点未动。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-13.md。

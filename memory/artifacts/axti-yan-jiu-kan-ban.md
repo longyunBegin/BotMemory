@@ -4,8 +4,8 @@
 - 名称：AXTI 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-12
-- 当前版本：v23
+- 最后更新：2026-12-13
+- 当前版本：v24
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -37,3 +37,4 @@
 - 2026-12-10，Muse，v20 → v21 每日刷新：最新价 $34.62（12-09 收盘，+3.78%）；12-09 无公司新公告，上涨为板块性；新增美联储加息 25bp 至 4.00–4.25% 一行；同日纠正页脚补「页面版本 v21。」标识。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-10.md。
 - 2026-12-11，Muse，v21 → v22 每日刷新：最新价 $32.67（12-10 收盘，-5.63%）；12-10 无公司新公告，下跌为板块性；Northland 会议 12-16 待举行；InP backlog 与现金两数仍待核实、未入库。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-11.md。
 - 2026-12-12，Muse，v22 → v23 每日刷新：最新价 $33.66（12-11 收盘，+3.03%）；12-11 无公司新公告，12-16 Northland 会议安排不变；Zacks 媒体评述与 backlog 超 $5 亿未入库（未核实）。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-12.md。
+- 2026-12-13，Muse，v23 → v24 每日刷新：周末无交易，最新收盘仍 12-11 的 $33.66（+3.03%）；12-12/13 无公司新公告、无新分析师调整；12-16 Northland 会议不变，验证点清单补入 2027-01-13 Needham 会议。Zacks 二手综述未入库。模型/客户线/验证点未动。详见 memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-13.md。
