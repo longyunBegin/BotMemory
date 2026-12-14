@@ -43,3 +43,7 @@
 - (2026-12-11 08:31+08，@lyAtomic) 已发 [英伟达拟保留区域云系统所有权](https://x.com/lyAtomic/status/2131185051698381122)：黄仁勋 12/10 众议院情报委员会准备好的证词提出对区域云的「end-to-end compliance business model」，提供完整系统并在整个寿命期保留所有权；配套现场检查、Fleet Intelligence、终端用户披露与商务部许可；「Starting immediately… we plan to offer Vera Rubin to regional cloud providers only under this framework」；未说适用于超大规模云，也未说收回已交付 Blackwell；细节仍待细化。〔引用：`memory/episodes/2026-12-12-midnight-sync.md`〕
 - (2026-12-11 23:50+08，@lyAtomic) 已发 [Meta Vera Rubin 4x 拆分](https://x.com/lyAtomic/status/2131416219114963391)：12/10 PyTorch 博客称 TorchTitan 协同优化在 GB300 NVL72 上已使吞吐翻倍，Rubin 优化再加 2 倍；优化运行与基线路由方式不同；博客称 early-access 系统。〔引用：`memory/episodes/2026-12-12-midnight-sync.md`〕
 - (2026-12-11 11:35+08，@lyAtomic) 已发 [Hyperbolic H100 租金](https://x.com/lyAtomic/status/2131231371964354870)：18 个月前广告牌 0.99 美元/小时难卖，如今挂牌 3–3.50 美元/小时且售罄；单一平台自报。〔引用：`memory/episodes/2026-12-12-midnight-sync.md`〕
+
+## 2026-12-14 日记精编（Muse；股数与回购）
+
+- (2026-12-13 晚，Muse) **股数问题已答**：拆股不等于增发；英伟达上市后基本未做增发募资，股数变化主要来自员工股权激励与回购注销；近年回购使股数每年净降约 1%，2026-09 回购授权增至 2350 亿美元。对照 AXTI 增发稀释，结论已写入瓶颈链模板第四关「股东能不能拿到钱」。〔引用：`memory/agents/muse/2026-12-14.md`〕
