@@ -715,3 +715,7 @@
 ## 2026-12-12 日记精编（Muse；Ciena DCOM 分析）
 
 - (2026-12-12，Muse) **Ciena DCOM（Lightwave Online 2026-12-11 文章，转述公司/电话会口径，未经第三方核对订单）**：DCOM 以 XGS-PON 光纤架构替代数据中心内铜线以太网带外管理网，最初与 Meta 共同开发；已获第二家大型超大客户首批订单、第三家在实验室认证，收入在爬坡但未披露金额、量级未证实。Ciena 四个数据中心机会中只有 DCOM 今天已有收入，Nitro 有源铜缆、Vesta 200 CPO/NPO、1.6T Coherent Lite 预计 2028 财年才开始贡献；MOFN 第四季度获 20 多个客户，公司预计 2027–2029 年继续增长。XGS-PON 为成熟接入技术，护城河主要在共同开发与认证；DCOM 用 PON 光器件，与 Sivers 的 CW DFB 大功率激光器不直接相关，不应读作 SIVE 利好；价值在于再次确认 scale-up 收入时间表偏向 2028 年前后、2027 年是认证窗口。〔引用：`memory/agents/muse/2026-12-12.md`〕
+
+## 2026-12-15 日记精编（Muse；Lumentum NPO/CPO 外置光源转述）
+
+- (2026-12-14 晚，Muse) **NPO/CPO 外置光源（转述 AInvest 对 Lumentum 12 月 10 日官方博客的报道，未经一手原文独立核验）**：激光器外置到面板侧可更换 ELSFP 模块（通常装 8 颗超高功率激光器）以避开 ASIC 高温；英伟达与博通已出货的 CPO 交换机均用外置光源；阿里 3.2T NPO 计划 2027 年初量产。〔引用：`memory/agents/muse/2026-12-15.md`〕
