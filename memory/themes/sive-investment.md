@@ -1215,3 +1215,8 @@
 ## 2026-12-17 对话补录 / 覆盖 12/16
 - (2026-12-16 22:49，用户 → X 助手，手机) 用户发来 Jabil 电话会 Q&A 的描述并要求「按照这个描述写一篇推文 要与SIVE关联」。描述称 Jabil 持续在渥太华投资下一代技术、没有把硅光边缘化，并把 Jabil 与 SIVE 合作的 1.6T DR8 LRO 模块写成使用 SIVE 的 CW-DFB 激光器。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` C〕
 - (2026-12-16 22:51，X 助手核对) 助手指出用户描述略掉了 Dastoor 原话「We are making progress, albeit a little bit slower than I expected on the silicon photonics」，渥太华是专门做 CPO 的开发中心，投入还在但硅光进度偏慢，不宜写成加速。「7 家」原话为「seven customers in the segment」，指智能基础设施板块，没说都是 AI 客户。Sivers 4 月 15 日公告写的是 DFB 激光器，不是 CW-DFB；本次 Jabil 电话会没有提到 Sivers。草稿结论「That's a path, not an order.」，22:52 已发。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` C〕
+
+## 2026-12-16 日记精编（Muse；Jabil 8-K 细节与光模块未提 + Rocket Lab/Viasat 邻近消息）
+
+- (2026-12-16，Muse) **Jabil FY2027 Q1 细节（SEC 8-K Exhibit 99.1 原文）**：收入 125.46 亿美元（同比 +51%），核心 EPS 4.96 美元，核心营业利润率 5.9%；全年指引收入 445 亿→504 亿美元、核心 EPS 17.55→22.25 美元、核心利润率 6.1%→6.5%、调整后自由现金流约 16 亿→18 亿美元以上，AI 相关收入预期约 276 亿美元（+92%）。经营现金流 6.09 亿美元、调整后自由现金流 4.28 亿美元，高于 GAAP 净利润约 4.04 亿美元。财报全文未提 optical/光模块/Sivers/silicon photonics、未披露分部收入；22:45 核查时电话会实录尚未检索到，已检索公告/报道/演示摘要未见光模块、1.6T、CWDM4/NPO 或 Sivers，不能断言实录全文未提，更不等于项目出问题。〔引用：`memory/agents/muse/2026-12-16.md`〕
+- (2026-12-16，Muse) **Rocket Lab/Viasat 定性为邻近消息、非新订单**：Rocket Lab 12 月 14 日获 Viasat 5.91 亿美元、160 颗 Equatys 卫星平台合同（另有约 10 亿美元增购选项），Viasat 12 月 9 日总包最高 26 亿美元、2029 年底才开始商用；Equatys 直连普通手机和物联网设备、不需专用终端，两份公告均未提 ALL.SPACE 或 Sivers。无线线验证仍看 ALL.SPACE 后续订单与 Sivers 四季度无线收入。〔引用：同上〕
