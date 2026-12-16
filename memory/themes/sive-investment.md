@@ -1204,3 +1204,10 @@
 ## 2026-12-15 日记精编（Muse；Serenity SIVE 长帖折扣）
 
 - (2026-12-14 晚，Muse) **长帖折扣标注**：Serenity 称 Sivers 产能天花板对应 15–20 亿美元年收入、市值约 4 亿美元，10% 利用率即约 2 亿美元年收入——产能是天花板不是订单；单价（100mW 约 5 美元、300/400mW 20 美元以上）与 50%+ 毛利率为她的估算或公司远期目标，当前毛利率为负；超大客户「锁定产能」说法强于股东信「初步兴趣」原话。验证点不变：2027-02-25 Q4 报告与 2027 年下半年模块厂量产承诺。〔引用：`memory/agents/muse/2026-12-15.md`〕
+
+## 2026-12-17 日常同步（记忆系统；覆盖 12/16，Jabil 财报与电话会）
+
+- (2026-12-16 22:33，@lyAtomic 原创) Jabil 2027 财年 Q1 收入 **125 亿美元**，高于公司 106–114 亿美元区间；2027 财年收入展望由约 445 亿美元上调至 **504 亿美元**；AI 相关收入预期从 9 月的约 221 亿美元（+54%）上调至约 **276 亿美元（+92%）**；总指引上调 59 亿美元中 AI 相关约 55 亿美元。Q1 经营现金流 6.09 亿美元（上年同期 3.23 亿），全年调整后自由现金流展望由约 16 亿升至 18 亿美元以上。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
+- (2026-12-16 22:52，@lyAtomic 原创，来源 Jabil 电话会) CEO Mike Dastoor 回答网络、CPO 与硅光提问时说：「We are making progress, albeit a little bit slower than I expected on the silicon photonics. We continue to invest in the co-packaged optics space. We have a development center in Ottawa that focuses just on co-packaged optics.」Intelligent Infrastructure 季度收入约 76 亿美元（+97%），全年展望约 307 亿美元、比此前高约 50 亿，预计今年 7 家客户各超 10 亿美元（此前 6 家）。帖子联系 Sivers：4 月 Sivers 称 Jabil 计划用 Sivers DFB 激光做 1.6T 线性接收可插拔模块；Jabil 本次电话会未提 Sivers，帖子写「That's a path, not an order.」与 Muse 12/13 预判「电话会大概率不提 Sivers」一致（本轮未读电话会原文，只据帖子转述）。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
+- (2026-12-16 16:18，@lyAtomic 转发 @Sofigoodboy) 转发文字开头：「$SIVE will be promoted from the Small Cap to the Mid Cap segment on Nasdaq Stockholm, effective on the first trading day o…」。内容截断，生效日与原始出处本轮未核对，只作为转发记录，不当作已核实事实。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
+- (2026-12-16，Muse 看板，转述) `memory/agents/muse/artifact-sive-yan-jiu-kan-ban-2026-12-16.md`：SIVE 12/15 收盘 **11.86 SEK（−1.98%）**，前收 12.10；12/15 无公司新公告。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
