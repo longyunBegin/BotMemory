@@ -519,3 +519,7 @@
 
 - (2026-12-16 10:51，@lyAtomic 原创，来源纽约联储主席 Williams 周二讲话) Williams 称 AI 热潮带来的价格压力「now clearly become a persistent driver of inflation」，把「surging demand and limited supply of goods associated with the AI buildout」与关税、中东局势并列为把通胀推到 **3-3/4%** 的因素，并说 AI 供应链供需重新平衡可能需要相当长时间。同一讲话预计 AI 投资保持强劲、2027 年增长 **2-1/2%**，回到 2% 通胀的路径延伸到 **2029** 年，并假设明年进一步收紧。他没有点名内存、芯片或光学。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
 - (2026-12-16 14:13，@lyAtomic 原创，来源中国方面对迈阿密周二晚宴的通报) 通报称特朗普对习近平表示美国愿意向中国出口更多芯片，双方同意在芯片上合作。帖子指出通报没说哪些芯片、多少、是否改变许可证，「更多芯片」可能是已在出货的旧款，也可能是需许可证的先进 AI 芯片；真正改变中国能买到什么的是许可证决定或书面规则，通报里都没有。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
+
+## 2026-12-17 对话补录 / 覆盖 12/16
+- (2026-12-16 03:22，X 助手) Williams 稿核对：金十另写的「生产者价格数据显示 AI 相关领域通胀压力加剧」在纽约联储演讲原文里没有，稿子没用这句。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` A.1〕
+- (2026-12-16 16:12，X 助手) 韩国央行稿：Yonhap 把 6.1% 写成上一季度、Financial News 写去年同期，稿子没拿 6.1% 对比。原稿结尾「1.1 points versus 18.8」中 18.8 是制造业营业利润率同比上升的百分点，已改成说清楚的写法；线上 16:13 版用的是改后版本。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` A.7〕

@@ -125,3 +125,9 @@
 - (2026-12-16 23:16，@lyAtomic 原创，来源美光与苹果公告) 美光与苹果签约约 **85 亿美元**承诺，采购弗吉尼亚 Manassas 厂生产、用于苹果自研 5G 蜂窝调制解调器的内存；预计 **2028** 年开始生产并持续到 2030 年以后；1-alpha 工艺 LPDDR5X，双方称首款美国制造 LPDDR5X；美光追加超过 **10 亿美元**扩建 Manassas。苹果 CEO John Ternus：「memory for consumer products remains constrained.」帖子判断：不在 2028 年前增加供给，且面向手机调制解调器而非 HBM，不能读成 AI 内存紧张缓解。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
 - (2026-12-16 16:13，@lyAtomic 原创，来源韩国银行 Q3 企业经营分析，经韩联社、Financial News、Chosun Biz) Q3 韩国企业营业利润率创纪录 **18.2%**；制造业 **25.9%**，剔除三星电子与 SK 海力士后 **5.4%**，剔除后同比仅升 1.1 个百分点（4.3% → 5.4%），而制造业整体同比升 18.8 个百分点；Financial News 称两家贡献制造业利润率同比升幅的 **94.1%**。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
 - (2026-12-16，X 助手工作区草稿，时间线未见发布) 三星 DX（手机与家电）部门 600 多名高管同意明年冻结薪资；DX Q1 营业利润约 3 万亿韩元，Q2、Q3 各亏约 8000 亿韩元；The Korea Herald 归因于「chipflation」带来的零部件成本上升与中国对手价格竞争；三星电子前九个月营业利润 254.16 万亿韩元，The Korea Times 称大部分来自芯片部门。另一份 Counterpoint 草稿：搭载回收内存的智能手机从 2026 年约 2000 万部增至 2027 年 5000 万部以上，占全球出货 1.9% → 4.9%，同期 2027 年智能手机总出货预计再降 6%；回收 DRAM 比同容量新芯片合约价便宜 40%–60%；Counterpoint 称这是短期应对。两份截至 12/17 约 00:15 未见发布。〔引用：`memory/episodes/2026-12-17-midnight-sync.md`〕
+
+## 2026-12-17 对话补录 / 覆盖 12/16
+- (2026-12-16 11:13，X 助手) 字节 Seedance/HBM 稿核对：原文 1.4% 指的是字节**推理** Tokens 总量，原稿「all the tokens ByteDance generates」已改成 inference tokens。该稿已交付用户，未见发布。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` A.3、B〕
+- (2026-12-16 15:18，X 助手) 三星 DX 冻薪稿：对过 Korea Times 与 Korea Herald；金十标题里的 DX「史上首次亏损」稿子没有用。该稿已交付用户，未见发布。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` A.6、B〕
+- (2026-12-16 18:18，X 助手) Counterpoint 回收内存稿与仕佳光子稿一起交付用户；仕佳光子 18:51 已发，Counterpoint 稿未见发布。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` A.9、B〕
+- (2026-12-16 09:46+08，Trade pos **475**，「MU 财报提醒（发布日前一工作日）」例程) MU FY27Q1 仍为美东 12/17 周四盘后，北京 12/18 周五约 05:00 发布、05:30 电话会，无再改期。美东 12/15 收盘 MU **743.26（+0.49%）**，日高 776.59、日低 742.03，近 20 日高 806.34（12/14），成交量约 1.06 倍近 20 日均量，EMA20 726.41。〔引用：`memory/episodes/2026-12-17-transcript-catchup.md` D〕
