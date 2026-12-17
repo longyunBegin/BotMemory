@@ -64,3 +64,11 @@
 ## 2026-12-16 日记精编（Muse；暂停中国四款芯片交付，路透转述）
 
 - (2026-12-15 晚，Muse) 路透报道（非英伟达官方公告）：英伟达已通知中国客户暂停交付四款本可合规销售的 AI 芯片（含 L20、RTX Pro 5000、RTX Pro 6000D），并取消 RTX Pro 5500 原定 12 月的小批量交付，原因与暂停时长未公布；中国和香港客户上季度贡献收入 110.5 亿美元（去年同期 29.7 亿美元）。〔引用：`memory/agents/muse/2026-12-16.md`〕
+
+## 2026-12-18 日常同步（记忆系统；覆盖 12/17，融资、出口管制与证词）
+
+- (2026-12-17 08:23，@lyAtomic 原创，来源 Bloomberg / WSJ) Anthropic 据报筹约 **170 亿美元**债务购买英伟达芯片，Goldman、Apollo、Blackstone 早期洽谈；若成交，将是英伟达 8 月 **5000 亿美元**融资合作下第一笔，该计划到 11 月尚未投放资金，原因之一是部分贷款方希望英伟达担保更大份额。对照 Anthropic 350 亿美元 TPU 债务中 Broadcom 支持约 85%。关注点：英伟达是否担保足够份额。〔引用：`memory/episodes/2026-12-18-midnight-sync.md` 第 1 节〕
+- (2026-12-17 09:52、11:16，@lyAtomic 原创，来源 Reuters) SpaceX 与 Broadcom 开发自研 AI 芯片，最早 2028 年年中生产、设计可能到 2029 年才可流片；随后 Musk 回复「Not true」，未说明否认哪一部分，Reuters 未撤回，视为有争议。Musk 此前称 SpaceX 完全基于英伟达硬件。〔引用：同上〕
+- (2026-12-17 12:39，@lyAtomic 原创，来源 CNBC、Politico) 众议院第三次否决 NDAA，205 对 216；AI Overwatch Act、MATCH Act、Chip Security Act、Remote Access Security Act 随之搁置，现行商务部规则不变。本届国会 1 月 3 日结束；若不成，帖子预期这些管制滑到 2027 年。〔引用：同上〕
+- (2026-12-17 21:59，@lyAtomic 原创，来源 Reuters) 参院银行委员会拟请英伟达董事长 Harvey Jones 及三名负责出口管制的董事公开听证作证，并寻求总法律顾问 Tim Teter 与商务部 Jeffrey Kessler 作证。作证请求，不是认定。〔引用：同上〕
+- (2026-12-17，X 助手工作区草稿，时间线未见) 纽约州总检察长 Letitia James 据 CNN 上月就董事会对 Huang 相关事务的知情情况展开调查；富国把英伟达目标价 **250 → 200 美元**；Lutnick 听证称 H200 出口许可草案曾给中国买家看并据其意见修改，收到 Huang 短信「$40 billion of sales gone because of your licenses.」，英伟达售出略少于 13 万颗。三份均未见发布。〔引用：`memory/episodes/2026-12-18-midnight-sync.md` 第 2 节〕
