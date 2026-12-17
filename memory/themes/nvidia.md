@@ -72,3 +72,7 @@
 - (2026-12-17 12:39，@lyAtomic 原创，来源 CNBC、Politico) 众议院第三次否决 NDAA，205 对 216；AI Overwatch Act、MATCH Act、Chip Security Act、Remote Access Security Act 随之搁置，现行商务部规则不变。本届国会 1 月 3 日结束；若不成，帖子预期这些管制滑到 2027 年。〔引用：同上〕
 - (2026-12-17 21:59，@lyAtomic 原创，来源 Reuters) 参院银行委员会拟请英伟达董事长 Harvey Jones 及三名负责出口管制的董事公开听证作证，并寻求总法律顾问 Tim Teter 与商务部 Jeffrey Kessler 作证。作证请求，不是认定。〔引用：同上〕
 - (2026-12-17，X 助手工作区草稿，时间线未见) 纽约州总检察长 Letitia James 据 CNN 上月就董事会对 Huang 相关事务的知情情况展开调查；富国把英伟达目标价 **250 → 200 美元**；Lutnick 听证称 H200 出口许可草案曾给中国买家看并据其意见修改，收到 Huang 短信「$40 billion of sales gone because of your licenses.」，英伟达售出略少于 13 万颗。三份均未见发布。〔引用：`memory/episodes/2026-12-18-midnight-sync.md` 第 2 节〕
+
+## 2026-12-18 对话补录（记忆系统；覆盖 12/17）
+
+- (2026-12-17，X 助手 `pos=761`、`762`、`770`、`774`) 四份英伟达相关未见草稿均已于 12/17 交付给用户，用户未回复、未表示搁置，公开时间线未见发布：① Apollo/Goldman 分层（07:19），助手将中间层口径由「客户违约时最高 25% 损失」校正为英伟达自身「剩余价值支持（针对芯片贬值）」口径 `backstop, which covers up to 25% of a deal`；② 纽约州总检察长 Letitia James 调查英伟达（08:23）；③ 富国下调英伟达目标价 250→200 美元（20:15），助手将引语 `bouncing` 改回原文 `bounce`；④ 商务部长 Lutnick 听证 H200 许可草案（23:15），助手将 `partly shaped by the customer` 改为争议未决（Lutnick 坚持最终条款由商务部掌控）。12/15 遗留 NVDA 30 日已实现波动率稿在 12/17 对话中无新状态，维持未发。〔引用：`memory/episodes/2026-12-18-transcript-catchup.md` 第二、四节〕
