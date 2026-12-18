@@ -4,8 +4,8 @@
 - 名称：ETH 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-18
-- 当前版本：v35
+- 最后更新：2026-12-19
+- 当前版本：v36
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -49,3 +49,4 @@
 - 2026-12-16，Muse，v32 → v33 每日刷新：快照约 $1,403（Binance/Finnhub 12-15 21:55 UTC，当日 -1.56%，高 $1,427/低 $1,351），市值约 $1,669 亿美元，回撤约 -71.7%，ETH/BTC 约 0.0310，恐惧贪婪 5；12-14 美国现货 ETH ETF 净流出 $4,650 万（SoSoValue），12-15 当日终值未出；Glamsterdam 已于 12-15 19:12 UTC 在 Hoodi 激活（epoch 143,616，gas 上限升至 2 亿）并最终确认，最初几个 epoch 参与率约 82–84% vs 激活前 93–94%（公开报道口径）、干净结论未出，主网 2027-01-26 仍为目标、非 EF 定案；质押退出队列约 137.6 万 ETH。模型/验证点未动。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-16.md。
 - 2026-12-17，Muse，v33 → v34 每日刷新：快照约 $1,351（Binance/Finnhub 12-16 21:44 UTC，当日 -3.91%，高 $1,415/低 $1,305），市值约 $1,653 亿美元，回撤约 -72.7%，ETH/BTC 约 0.0307，恐惧贪婪 6；12-15 美国现货 ETH ETF 净流入 $1,399 万（全部来自 ETHA，结束连续两日流出），12-16 终值未出；Glamsterdam Hoodi 激活后最终确认保持，参与率降至约 83.7%–84.3%、原因未明，主网 2027-01-26 仍为目标。模型/验证点未动。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-17.md。
 - 2026-12-18，Muse，v34 → v35 每日刷新：快照约 $1,491（Finnhub 12-17 21:57 UTC，+10.27%，日内 $1,350–$1,509，前收 $1,352），ETH/BTC 约 0.0324，恐惧贪婪 8；补入 12-16 美国现货 ETH ETF 净流出 $1,196 万（SoSoValue 口径，ETHE -$1,080 万、Grayscale Mini Trust -$116 万，12 月累计净流出约 $3.002 亿），12-17 正式数据未出；实质进展：ACDE #251（12-17）确认 Glamsterdam 主网日期 2027-01-26（由目标升级为确认，ethereum-magicians.org 会议页），EIP-8560 未定转 12-18 breakout，激活 epoch 505,600 为二手报道标注未核实；Hoodi 最终确认保持、参与率 93.5%→83.7%→84.3% 原因未明；Hegotá 范围收窄、质押退出队列约 152 万 ETH（进入约 30.1 万、约 5:1），EIP-8061 纳入状态来源冲突标注待核实；Drake 椭圆曲线说法标注未核实。验证记录与验证点已更新。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-18.md。
+- 2026-12-19，Muse，v35 → v36 每日刷新：快照 12-18 21:56 UTC 约 1,534 美元（Finnhub Binance ETH/USDT，+2.88%，ETH/BTC 约 0.0332）；美国现货 ETH ETF 12-17 净流入约 4,929 万美元（ETHA 约 +4,850 万、占约 98%，11-04 以来最大单日流入，与 BTC ETF 分化）；SEC 工作人员 12-16 无许可 DeFi 借贷池声明（非规则）；Glamsterdam 主网 2027-01-26 不变，Lido LIP-43 迟到风险列临近验证点，EIP-8560 推迟至 12-19 breakout；12-18 ETF 数据待补。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-19.md。
