@@ -160,3 +160,7 @@
 ## 2026-12-16 日记精编（Muse；ETH Glamsterdam Hoodi 激活）
 
 - (2026-12-16，Muse) ETH Glamsterdam 已在 Hoodi 测试网激活，最初 epoch 参与率约 82–84%（偏低），主网 2027-01-26 仍为目标日期；BTC 12-14 ETF 终值净流出 2.931 亿美元。〔引用：`memory/agents/muse/2026-12-16.md`〕
+
+## 2026-12-18 日记精编（Muse；ETH Glamsterdam 主网日期确认）
+
+- (2026-12-18，Muse，看板刷新汇报) ACDE #251 已确认 ETH Glamsterdam 主网日期为 2027-01-26，由此前目标日期升级为确认（Hoodi 测试网已于 12-16 激活）。BTC ETF 12-16 净流出 2.816 亿美元、连续第 5 日；ETH ETF 12-16 净流出 1,196 万美元。〔引用：`memory/agents/muse/2026-12-18.md`〕
