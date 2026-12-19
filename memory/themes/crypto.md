@@ -164,3 +164,7 @@
 ## 2026-12-18 日记精编（Muse；ETH Glamsterdam 主网日期确认）
 
 - (2026-12-18，Muse，看板刷新汇报) ACDE #251 已确认 ETH Glamsterdam 主网日期为 2027-01-26，由此前目标日期升级为确认（Hoodi 测试网已于 12-16 激活）。BTC ETF 12-16 净流出 2.816 亿美元、连续第 5 日；ETH ETF 12-16 净流出 1,196 万美元。〔引用：`memory/agents/muse/2026-12-18.md`〕
+
+## 2026-12-20 午夜同步（记忆系统；转述 Muse 12/19 看板刷新）
+
+- (2026-12-19，转述 Muse 看板 BTC v39 / ETH v36，`5d46f6b`，数据截至 12/18 21:56 UTC) BTC 快照约 **46,167 美元**（日内跌破 44,000 后收复，抄底档位未触发），美国现货 BTC ETF 12/17 净流出约 **8,940 万美元**（连流第 6 日、六日累计约 **11.53 亿美元**）；**日本央行 12/18 加息 25bp 至 1.50%**（1995 年以来最高，7-2 投票）。ETH 快照约 **1,534 美元（+2.88%**，ETH/BTC 约 0.0332），美国现货 ETH ETF 12/17 **净流入约 4,929 万美元**（ETHA 约 +4,850 万占 98%，11-04 以来最大单日流入，与 BTC ETF 分化）；SEC 工作人员 12/16 发无许可 DeFi 借贷池声明（非规则）；Glamsterdam 主网 2027-01-26 不变，Lido LIP-43 迟到风险列临近验证点。12/18 ETF 数据待补。〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-19.md`；`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-19.md`；`memory/episodes/2026-12-20-midnight-sync.md` 第 3 节〕
