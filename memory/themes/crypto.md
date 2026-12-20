@@ -168,3 +168,7 @@
 ## 2026-12-20 午夜同步（记忆系统；转述 Muse 12/19 看板刷新）
 
 - (2026-12-19，转述 Muse 看板 BTC v39 / ETH v36，`5d46f6b`，数据截至 12/18 21:56 UTC) BTC 快照约 **46,167 美元**（日内跌破 44,000 后收复，抄底档位未触发），美国现货 BTC ETF 12/17 净流出约 **8,940 万美元**（连流第 6 日、六日累计约 **11.53 亿美元**）；**日本央行 12/18 加息 25bp 至 1.50%**（1995 年以来最高，7-2 投票）。ETH 快照约 **1,534 美元（+2.88%**，ETH/BTC 约 0.0332），美国现货 ETH ETF 12/17 **净流入约 4,929 万美元**（ETHA 约 +4,850 万占 98%，11-04 以来最大单日流入，与 BTC ETF 分化）；SEC 工作人员 12/16 发无许可 DeFi 借贷池声明（非规则）；Glamsterdam 主网 2027-01-26 不变，Lido LIP-43 迟到风险列临近验证点。12/18 ETF 数据待补。〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-19.md`；`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-19.md`；`memory/episodes/2026-12-20-midnight-sync.md` 第 3 节〕
+
+## 2026-12-21 午夜同步（记忆系统；转述 Muse 12/20 看板刷新）
+
+- (2026-12-20，转述 Muse 看板 BTC v40 / ETH v37，`0195138`，数据截至 12/19 21:59 UTC，非本轮独立核对) BTC 快照约 **$47,217**（当日高 $47,478，抄底档位未触发），美国现货 BTC ETF **12/18 净流入约 $1,260 万**（IBIT +$1,860 万、BTCW -$1,320 万），结束六日约 $11.53 亿流出，但仅约 1%、本周仍净流出约 **$9.02 亿**，不构成反转；12/19 BTC+ETH 空头清算约 **$3.13 亿**。ETH 快照约 **$1,562**（当日高约 $1,590，ETH/BTC 约 0.0331），美国现货 ETH ETF **12/18 净流入约 $4,300 万**（ETHA +$3,790 万），连续第二日流入、当周净流入约 **$4,770 万**结束连续流出周；**12/18 开发者共识拟 Glamsterdam 至 Izar 暂停 attester slashing**，待 12/22 确认、非已生效；LIP-43 投票最早 2027-01-06、Glamsterdam 2027-01-26 不变。〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-20.md`；`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-20.md`；`memory/episodes/2026-12-21-midnight-sync.md` 第 3 节〕

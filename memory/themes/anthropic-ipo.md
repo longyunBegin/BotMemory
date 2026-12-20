@@ -90,3 +90,7 @@
 ## 2026-12-12 日常同步（记忆系统；更正 12/10 ANT 定盘；Ramp 份额）
 - (2026-12-11，记忆系统) 更正 ANT 12/10 官方收盘 **116.20**（相对 12/09 收 118.47 为 −1.92%，开 120.18、高 124.29、低 115.05，量 83,093,800；昨夜 last 120.13 作废）。12/11 未定盘 last 118.74（+2.18%）。〔引用：`memory/episodes/2026-12-12-midnight-sync.md`〕
 - (2026-12-11，@lyAtomic) Ramp AI Index：Anthropic 在 Ramp token 花费份额 52.9% → 60.7%（截至 11/6 当周至四周后），OpenAI 42.7% → 34.2%（[帖 2131227135776051269](https://x.com/lyAtomic/status/2131227135776051269)）。Nscale 与 Anthropic 450 亿美元 Monarch 协议、博通与 Anthropic 相关残值担保见 `memory/themes/us-macro-options.md` 本节。〔引用：`memory/episodes/2026-12-12-midnight-sync.md`〕
+
+## 2026-12-21 午夜同步（记忆系统；覆盖 12/20）
+
+- (2026-12-20 18:35，@lyAtomic 原创，`2134598633282814166`) Anthropic 联创 Sam McCandlish 12/19 在 X 披露：下一代 Opus 将对 LLM 预训练研究设可见拦截（应用内自动回退旧版 Claude、API 可选回退），且自 **Fable 5.2** 起已通过训练调整放缓公开模型在 LLM 研究上的进步，目标是不明显超过 **Opus 5.5**，理由是防止公开模型加速发现「算力乘数」（compute multipliers）；但同时明言「**我们自己的研究模型没有这些限制**」。日常编程及非 LLM 机器学习（金融/推荐/反欺诈）不在目标内，承认会误伤部分正当研究，并宣布下一次重大预训练推迟至少 **6 周**。引发研究者在 `#DeClaude` 下退订反应，且未公布拦截判定标准。〔引用：`memory/episodes/2026-12-21-midnight-sync.md` 第 1 节〕
