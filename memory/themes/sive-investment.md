@@ -1245,3 +1245,8 @@
 ## 2026-12-22 午夜同步（记忆系统；覆盖 12/21）
 
 - (2026-12-21 16:24，@lyAtomic 原创，`2134927921533923519`) **`$SIVE` 2027 年 5 月 27 日 AGM 提名委员会公告反映股东结构大幅换血**：瑞典制度下提名委员会由前三大投票权股东各派 1 人加董事长组成，负责提名董事会、薪酬与审计师。较 2026 AGM，三大委派股东全部更换——退出为 **Achilles Capital（Erik Fällström）、Kairos Ventures、Cicero Fonder**；新进为两家瑞典大型机构 **Swedbank Robur** 与 **Handelsbanken Fonder**，加上 **CEO Vickram Vathulya**；Handelsbanken 的 **Anna Henricsson** 接替 Achilles 的 **Jörgen Durban** 任委员会主席；董事 **Todd Thomson** 留任但由上届代表 Kairos Ventures 改为本届由 CEO Vickram Vathulya 委派。两项限定：① 名册依据 **2026-08-31 Euroclear Sweden** 数据，非最新持股；② Sivers 11 月曾提示大量股份存于境外名义持有人/托管账户（不主动申报则不显名）且大股东可放弃席位。股东提案截止 **2027-03-15**，AGM 日期 **2027-05-27**。（该帖非 `x-jin10-posts` 产物，具体起草助手待主对话补录核对；Muse 12/21 06:00 看板 v43 刷新早于该公告。）〔引用：`memory/episodes/2026-12-22-midnight-sync.md` 第 1、3 节〕
+
+## 2026-12-22 对话补录（记忆系统；覆盖 12/21）
+
+- (2026-12-21 16:22–16:24，X 助手) **16:24 发布的 `$SIVE` 2027 AGM 提名委员会帖（`2134927921533923519`）由 X 助手起草**：用户 16:22 在 X 助手对话中委托「帮我对sive 最新的文章 生成一篇帖子」并附 Sivers 公告链接；助手对照 2026 AGM 通知与 11/16 组建公告后以草稿卡片交付，用户 16:24 在卡片上点发布。SIVE · SIVE Watch 与 X内容产出 12/21 无此帖相关讨论。〔引用：memory/episodes/2026-12-22-transcript-catchup.md 主题 B〕
+- (2026-12-21 09:18，SIVE · SIVE Watch 周历) Cision 最新公告仍为 11/30 三季报，下一锁定日 2027-02-25 四季报；12/18 SIVE.ST 收 13.85 克朗（-1.42%）。本周盯 Jabil Beta（12 月）、LiDAR 四季度开始出货、文晔首单三个窗口。FI 空头登记合计净空头 9.76%（持仓日 12/18），列名持仓含 Millennium International 0.86%、Millennium Capital (DIFC) 0.61%（两条分别列出，不合并）。未涉及提名委员会。〔引用：memory/episodes/2026-12-22-transcript-catchup.md 主题 D〕
