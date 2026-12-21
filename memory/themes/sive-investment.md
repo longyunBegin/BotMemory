@@ -1241,3 +1241,7 @@
 ## 2026-12-18 日记精编（Muse；补记 12-17 AWS–STMicro 瓶颈过滤器解读）
 
 - (2026-12-17，Muse，核 STMicro 官方公告) AWS 与 STMicro 签第二个多年期、数十亿美元协议，ST 规模化供应 InP CW 激光器，AWS 获最多 1360 万股认股权证（行权价 40.7966 美元，归属与实际购买激光器的付款挂钩）；路透/MarketBeat 转述 ST 称协议非排他、激光收入 2027 年只是小贡献、2028 年才有意义，ST 未来两年投 2.5 亿美元以上在法国建年产数亿颗产能、收购 Almae 的 InP 激光技术，且不自制 InP 衬底、要向外 securing 供应链。解读：客户抢产能并以股权绑定验证瓶颈，但 AWS 选高量产巨头而非小厂，2027 年仍是 SIVE 类小厂窗口、2028 年起巨头产能压过来缩短其期权时间价值，衬底层（AXTI）因巨头也要买衬底而更紧；验证点为 Sivers 2027-02-25 四季报的格拉斯哥爬坡与具名客户，及 ST 点名谁供衬底。〔引用：`memory/agents/muse/2026-12-18.md`〕
+
+## 2026-12-22 午夜同步（记忆系统；覆盖 12/21）
+
+- (2026-12-21 16:24，@lyAtomic 原创，`2134927921533923519`) **`$SIVE` 2027 年 5 月 27 日 AGM 提名委员会公告反映股东结构大幅换血**：瑞典制度下提名委员会由前三大投票权股东各派 1 人加董事长组成，负责提名董事会、薪酬与审计师。较 2026 AGM，三大委派股东全部更换——退出为 **Achilles Capital（Erik Fällström）、Kairos Ventures、Cicero Fonder**；新进为两家瑞典大型机构 **Swedbank Robur** 与 **Handelsbanken Fonder**，加上 **CEO Vickram Vathulya**；Handelsbanken 的 **Anna Henricsson** 接替 Achilles 的 **Jörgen Durban** 任委员会主席；董事 **Todd Thomson** 留任但由上届代表 Kairos Ventures 改为本届由 CEO Vickram Vathulya 委派。两项限定：① 名册依据 **2026-08-31 Euroclear Sweden** 数据，非最新持股；② Sivers 11 月曾提示大量股份存于境外名义持有人/托管账户（不主动申报则不显名）且大股东可放弃席位。股东提案截止 **2027-03-15**，AGM 日期 **2027-05-27**。（该帖非 `x-jin10-posts` 产物，具体起草助手待主对话补录核对；Muse 12/21 06:00 看板 v43 刷新早于该公告。）〔引用：`memory/episodes/2026-12-22-midnight-sync.md` 第 1、3 节〕
