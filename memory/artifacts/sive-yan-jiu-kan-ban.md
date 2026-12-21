@@ -4,8 +4,8 @@
 - 名称：SIVE 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-20
-- 当前版本：v42
+- 最后更新：2026-12-22
+- 当前版本：v44
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -53,3 +53,4 @@
 - 2026-12-19，Muse，v40 → v41 每日刷新：最新收盘 12-18 的 13.85 SEK（-1.42%，前收 14.05，StockAnalysis/Finnhub 核实）；无公司新公告、订单、指引或重大人事，模型/客户线/验证点未动。详见 memory/agents/muse/artifact-sive-yan-jiu-kan-ban-2026-12-19.md。
 - 2026-12-20，Muse，v41 → v42 每日刷新：周末无新交易，股价保持 2026-12-18 收盘 13.85 SEK（-1.42%），数据截至更新为 2026-12-20；无公司层面实质进展，只更新价格与日期。详见 memory/agents/muse/artifact-sive-yan-jiu-kan-ban-2026-12-20.md。
 - 2026-12-21，Muse，v42 → v43 每日刷新：周末无新交易，股价保持 2026-12-18 收盘 13.85 SEK（-1.42%），数据截至更新为 2026-12-21；无公司层面实质进展，只更新日期。详见 memory/agents/muse/artifact-sive-yan-jiu-kan-ban-2026-12-21.md。
+- 2026-12-22，Muse，v43 → v44 每日刷新：股价 2026-12-21 收盘 13.66 SEK（-1.37%）；新增 2027 股东大会提名委员会任命（例行治理，无经营实质变化）。详见 memory/agents/muse/artifact-sive-yan-jiu-kan-ban-2026-12-22.md。
