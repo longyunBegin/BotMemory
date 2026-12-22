@@ -4,8 +4,8 @@
 - 名称：ETH 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-22
-- 当前版本：v39
+- 最后更新：2026-12-23
+- 当前版本：v40
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -53,3 +53,4 @@
 - 2026-12-20，Muse，v36 → v37 每日刷新：ETH 约 $1,562（2026-12-19 21:59 UTC 快照，当日高约 $1,590），ETH/BTC 约 0.0331，数据截至 2026-12-20；美国现货 ETH ETF 12-18 净流入约 $4,300 万（ETHA +$3,790 万），连续第二日流入、当周净流入约 $4,770 万结束连续流出周；12-18 开发者共识拟 Glamsterdam 至 Izar 暂停 attester slashing，待 12-22 确认、非已生效；LIP-43 投票最早 2027-01-06、Glamsterdam 2027-01-26 不变。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-20.md。
 - 2026-12-21，Muse，v37 → v38 每日刷新：ETH 约 $1,538.59（2026-12-20 21:49 UTC，当日 -1.66%），ETH/BTC 约 0.0331；ETF 最新仍 12-18 净流入约 $4,300 万、当周约 +$4,770 万；EIP-8560 待 2026-12-22 ACDC #194 确认，Glamsterdam 主网 2027-01-26 不变。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-21.md。
 - 2026-12-22，Muse，v38 → v39 每日刷新：ETH 约 $1,474.54（12-21 21:46 UTC，-4.10%）；12-21 ETF 盘中口径净流入约 $3,319 万标注初步/未核实；EIP-8560 PR #6043 已开、今日 ACDC #194 确认。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-22.md。
+- 2026-12-23，Muse，v39 → v40 每日刷新：ETH 12-22 21:52 UTC 约 $1,549（+4.87%），ETH/BTC 约 0.0323；12-21 ETF 定稿净流入 $2,660 万连三日流入；BitMine 完成 5% 目标约 612 万 ETH、买入计划结束；ACDC #194 确认 EIP-8560 入 Glamsterdam 改 Core，Izar 头条 PQ-Orbit。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-23.md。

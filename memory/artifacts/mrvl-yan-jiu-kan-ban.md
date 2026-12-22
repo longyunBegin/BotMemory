@@ -4,8 +4,8 @@
 - 名称：MRVL 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-22
-- 当前版本：v33
+- 最后更新：2026-12-23
+- 当前版本：v34
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -47,3 +47,4 @@
 - 2026-12-20，Muse，v30 → v31 每日刷新：周末无新交易，股价保持 2026-12-18 收盘 $175.20（-0.84%），数据截至更新为 2026-12-20；Lumentum 交易 HSR 首个等待期 2026-12-21 到期，12-17 S-4/A 预计到期前收到 FTC Second Request，未见已收到新披露，标注预计、未核实落地；股东会 2027-02-09 不变。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-20.md。
 - 2026-12-21，Muse，v31 → v32 每日刷新：股价保持 2026-12-18 收盘 $175.20（-0.84%），数据截至 2026-12-21；与 Lumentum 合并 HSR 首个等待期今日 2026-12-21 23:59 ET 到期，预计 FTC Second Request 截至今晨未见落地披露，标注待今日结果。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-21.md。
 - 2026-12-22，Muse，v32 → v33 每日刷新：股价 2026-12-21 收盘 $174.90（-0.17%）；HSR 等待期美东 12-21 23:59 到期、刷新时未到期，Second Request 未见披露。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-22.md。
+- 2026-12-23，Muse，v33 → v34 每日刷新：股价 2026-12-22 收盘 $161.53（-7.64%，重大异动）；全股票对价按市价约 $727/LITE 股；HSR 首个等待期美东 12-21 23:59 到期，仍未见是否收到 FTC Second Request 披露，待 SEC 文件。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-23.md。
