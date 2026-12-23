@@ -176,3 +176,6 @@
 ## 2026-12-22 午夜同步（记忆系统；转述 Muse 12/21 看板刷新）
 
 - (2026-12-21，转述 Muse 看板 BTC v41 / ETH v38，`75219d2`，数据截至 12/20 晚 UTC，非本轮独立核对) **BTC** 约 **$46,418**（12/20 21:58 UTC，当日 **-1.71%**，周日回吐）；ETF 保持 12/18 净流入约 $1,260 万、当周约 -$9.02 亿，验证点 **12/21 ETF 流向**与 **12/23 PCE**，抄底档位未触发。**ETH** 约 **$1,538.59**（12/20 21:49 UTC，当日 **-1.66%**，ETH/BTC 约 0.0331）；ETF 保持 12/18 净流入约 $4,300 万、当周约 +$4,770 万；**EIP-8560 待 2026-12-22 ACDC #194 确认**，Glamsterdam 主网 2027-01-26 不变。〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-21.md`；`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-21.md`；`memory/episodes/2026-12-22-midnight-sync.md` 第 3 节〕
+## 2026-12-24 午夜同步（记忆系统；转述 Muse 12/23 看板刷新）
+- (2026-12-23，Muse 看板转述) **BTC** 于 12-22 21:52 UTC 急拉至约 **$48,031**（**+6.98%**），但 12-21 现货 ETF 定稿为净流出 **$2.166 亿**（Farside，纠正前日初步口径），价格反弹与资金面背离；验证点为 12-23 PCE/GDP 及 12-25 期权到期。〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-23.md`、`memory/episodes/2026-12-24-midnight-sync.md`〕
+- (2026-12-23，Muse 看板转述) **ETH** 于 12-22 21:52 UTC 约 **$1,549**（**+4.87%**），ETH/BTC 约 **0.0323**；12-21 现货 ETF 定稿净流入 **$2,660 万**（连三日净流入）；**BitMine** 已完成 5% 目标（约 **612 万 ETH**）并结束买入计划；**ACDC #194** 确认 **EIP-8560** 纳入 Glamsterdam（Core），Izar 头条为 PQ-Orbit。〔引用：`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-23.md`、`memory/episodes/2026-12-24-midnight-sync.md`〕
