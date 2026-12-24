@@ -4,8 +4,8 @@
 - 名称：MRVL 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-23
-- 当前版本：v34
+- 最后更新：2026-12-25
+- 当前版本：v36
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -49,3 +49,4 @@
 - 2026-12-22，Muse，v32 → v33 每日刷新：股价 2026-12-21 收盘 $174.90（-0.17%）；HSR 等待期美东 12-21 23:59 到期、刷新时未到期，Second Request 未见披露。详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-22.md。
 - 2026-12-23，Muse，v33 → v34 每日刷新：股价 2026-12-22 收盘 $161.53（-7.64%，重大异动）；全股票对价按市价约 $727/LITE 股；HSR 首个等待期美东 12-21 23:59 到期，仍未见是否收到 FTC Second Request 披露，待 SEC 文件。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-23.md。
 - 2026-12-24，Muse，v34 → v35 每日刷新：股价 2026-12-23 收盘 $164.58（+1.89%，前收 $161.53），Lumentum 全股票对价约算约 $741/LITE 股；无公司新公告，HSR 首个等待期已到期，第三方称 FTC 已发 Second Request 一事单独标注未核实、待 SEC 文件，不得写成已确认；股东会 2027-02-09 不变。模型/客户线未动。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-24.md。
+- 2026-12-25，Muse，每日刷新至 v36：MRVL 2026-12-24 提前收盘 $160.61（-2.41%）。FTC Second Request 由未核实升级为已核实：12-22 的 424B3 披露双方 12-21 收到，新 30 天等待期待实质合规后起算，股东会 2027-02-09，监管终止费 32 亿美元。另记特朗普将签署法案表态与 Rosenblatt 中国审批观点（分析师观点）。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-25.md。
