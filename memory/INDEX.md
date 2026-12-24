@@ -41,6 +41,7 @@
 | Gemini 聊天助手 vs API 接法 | `memory/themes/gemini.md` |
 | NVDA / 英伟达 | `memory/themes/nvidia.md` |
 | Cashi（香港稳定币 Visa 虚拟卡） | `memory/themes/cashi.md` |
+| Stripe 深度专栏与专家路径 | `memory/themes/stripe.md` |
 
 首次批量分类：2026-09-13
 
