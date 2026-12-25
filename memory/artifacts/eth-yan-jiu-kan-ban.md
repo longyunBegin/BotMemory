@@ -4,8 +4,8 @@
 - 名称：ETH 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-25
-- 当前版本：v42
+- 最后更新：2026-12-26
+- 当前版本：v43
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -56,3 +56,4 @@
 - 2026-12-23，Muse，v39 → v40 每日刷新：ETH 12-22 21:52 UTC 约 $1,549（+4.87%），ETH/BTC 约 0.0323；12-21 ETF 定稿净流入 $2,660 万连三日流入；BitMine 完成 5% 目标约 612 万 ETH、买入计划结束；ACDC #194 确认 EIP-8560 入 Glamsterdam 改 Core，Izar 头条 PQ-Orbit。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-23.md。
 - 2026-12-24，Muse，v40 → v41 每日刷新：ETH 约 $1,518（12-23 21:49 UTC，当日 -1.59%，ETH/BTC 约 0.0323）；12-22 现货 ETF 净流出约 $3,250 万（Farside）结束连续三日流入，12-23 终值未出；基金会「战时模式」与 Hegotá 目标提前至 2027 年一季度（报道口径）入验证记录，Glamsterdam 2027-01-26 与 BitMine 5% 不变。模型/验证框架未动。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-24.md。
 - 2026-12-25，Muse，每日刷新至 v42：ETH 约 $1,549（12-24 21:55 UTC，+2.10%，日内高约 $1,604），ETH/BTC 约 0.0319。12-23 现货 ETF 净流出 -1,370 万美元（连续第二日）；Glamsterdam 2027-01-26 不变，无协议层新进展。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-25.md。
+- 2026-12-26，Muse，每日刷新至 v43：ETH 约 $1,585（Binance/Finnhub 2026-12-25 21:58 UTC，当日 +2.34%，日内高约 $1,626、低约 $1,546，12-24 UTC 日收约 $1,561），ETH/BTC 约 0.0319，恐惧贪婪指数 15。美国现货 ETH ETF 12-24 净流入 +$3,640 万（Farside，全部来自 Grayscale Ethereum Mini Trust），圣诞周四日合计 +$1,680 万；12-25 休市，下一交易日 12-28。Glamsterdam 主网 2027-01-26 不变，协议层无新进展。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-26.md。
