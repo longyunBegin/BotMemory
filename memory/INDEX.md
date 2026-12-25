@@ -52,6 +52,7 @@
 | 助手 | 空间 |
 |------|------|
 | Muse | `memory/agents/muse/` |
+| 新机器人 | `memory/agents/6ea4ae50-1605-450e-b92f-726ce880d37e/` |
 
 ## 看板登记
 

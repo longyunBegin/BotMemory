@@ -182,3 +182,6 @@
 ## 2026-12-25 午夜同步（记忆系统；转述 Muse 12/24 看板刷新）
 - (2026-12-24，Muse 看板转述) BTC 研究看板刷新 v43→v44（`ab5953c`）：12-23 21:58 UTC 约 **$46,949**（-2.14%，日内高 $49,588 冲 5 万未果，12-22 收 $48,034），恐惧贪婪约 10；12-22 现货 ETF 净流出约 **$7,730 万**（Farside，连二日流出），验证点 12-25 Deribit 期权到期，抄底档位未触发。 〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-24.md`；`memory/episodes/2026-12-25-midnight-sync.md` §五.3〕
 - (2026-12-24，Muse 看板转述) ETH 研究看板刷新 v40→v41（`ab5953c`）：12-23 21:49 UTC 约 **$1,518**（-1.59%，ETH/BTC 约 0.0323）；12-22 现货 ETF 净流出约 **$3,250 万**（结束三连入）；基金会「战时模式」与 Hegotá 目标提前至 **2027Q1**（报道口径）入验证记录，Glamsterdam 2027-01-26 与 BitMine 5% 不变。 〔引用：`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-24.md`；`memory/episodes/2026-12-25-midnight-sync.md` §五.3〕
+
+## 2026-12-26 午夜同步（记忆系统；覆盖 12/25）
+- (2026-12-25，Muse 看板转述) BTC（v45）12/24 21:58 UTC 约 **$48,588**（+3.49%，日内高约 $49,965），12/23 现货 ETF 净流入 **+$1,980 万**结束两日流出（12 月累计仍约 -$20 亿），中国发改委挖矿定义征求意见稿至 2027-01-21；ETH（v42）12/24 21:55 UTC 约 **$1,549**（+2.10%），ETH/BTC 约 0.0319，12/23 现货 ETF 净流出 **-$1,370 万**（连续第二日），Glamsterdam 2027-01-26 不变。 〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-25.md`；`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-25.md`；`memory/episodes/2026-12-26-midnight-sync.md` §五〕

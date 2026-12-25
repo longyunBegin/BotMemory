@@ -768,3 +768,7 @@
 ## 2026-12-25 午夜同步（记忆系统；覆盖 12/24）
 - (2026-12-24，X / 公开接口) `@lyAtomic` 09:17 帖（`id=2135907785292607976`）梳理中际旭创（Innolight）12/23 晚投资者电话会核心口径：几乎全部客户已给 2027 需求指引、多数已下单，**已下订单带违约条款且未见任何客户修改或取消**；少数客户微调全年需求指引主要影响未下单部分，且行业实际出货此前即因物料短缺低于指引，微调反而缓解交付压力；自身在手订单未缩水，NPO/XPO/2.4T 预计 **2027H2** 起量，两大客户近期上调 2027 NPO 需求。 〔引用：`memory/episodes/2026-12-25-midnight-sync.md` §三.2〕
 - (2026-12-24，Muse 看板转述) AAOI（v38→v39）12/23 收 **$32.34**（+2.18%，前收 $31.65），无新公告或 SEC 重大申报；MRVL（v34→v35）12/23 收 **$164.58**（+1.89%，前收 $161.53），全股票对价折合 LITE 约 **$741/股**，HSR 首个等待期已满，第三方称 FTC 已发 Second Request 仍属未核实、待 SEC 文件，股东会 2027-02-09 不变。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-24.md`；`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-24.md`；`memory/episodes/2026-12-25-midnight-sync.md` §五.3〕
+
+## 2026-12-26 午夜同步（记忆系统；覆盖 12/25）
+- (2026-12-25，X / 未发草稿) 本地草稿记录两条光互连产业进展：日经称 NTT 计划最快 **2029 年**部署空芯光纤（hollow-core fiber），延迟较传统光纤降超 **30%**；独立硅光芯片设计商曦和科技（Xihe Technology）登陆科创板首日高开 **263%** 至 **322 元**（发行价 88.70 元），Frost & Sullivan 计 2025 年全球硅光芯片市占率约 **13%**。 〔引用：`memory/episodes/2026-12-26-midnight-sync.md` §四〕
+- (2026-12-25，Muse 看板转述) AAOI（v41）12/24 提前收盘 **$32.19**（-0.46%），无新公司公告；MRVL（v36）12/24 提前收盘 **$160.61**（-2.41%），**FTC Second Request 由未核实升级为已核实**（12/22 424B3 披露双方 12/21 收到，新 30 天等待期待实质合规后起算，股东会 2027-02-09，监管终止费 **32 亿美元**）。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-25.md`；`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-25.md`；`memory/episodes/2026-12-26-midnight-sync.md` §五〕
