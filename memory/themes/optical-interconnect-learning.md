@@ -772,3 +772,7 @@
 ## 2026-12-26 午夜同步（记忆系统；覆盖 12/25）
 - (2026-12-25，X / 未发草稿) 本地草稿记录两条光互连产业进展：日经称 NTT 计划最快 **2029 年**部署空芯光纤（hollow-core fiber），延迟较传统光纤降超 **30%**；独立硅光芯片设计商曦和科技（Xihe Technology）登陆科创板首日高开 **263%** 至 **322 元**（发行价 88.70 元），Frost & Sullivan 计 2025 年全球硅光芯片市占率约 **13%**。 〔引用：`memory/episodes/2026-12-26-midnight-sync.md` §四〕
 - (2026-12-25，Muse 看板转述) AAOI（v41）12/24 提前收盘 **$32.19**（-0.46%），无新公司公告；MRVL（v36）12/24 提前收盘 **$160.61**（-2.41%），**FTC Second Request 由未核实升级为已核实**（12/22 424B3 披露双方 12/21 收到，新 30 天等待期待实质合规后起算，股东会 2027-02-09，监管终止费 **32 亿美元**）。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-25.md`；`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-25.md`；`memory/episodes/2026-12-26-midnight-sync.md` §五〕
+
+## 2026-12-26 对话补录（记忆系统；覆盖 12/25）
+
+- (2026-12-25 13:51，Research) 用户请整理 Seeking Alpha 文章「I Called The AI Bottlenecks Of 2026, Here Are My 2027 Picks」（作者 Julia Ostian，北京时间 12/24 发布）。正文在付费墙后，助手只据公开的 4 条摘要和股票标签转述作者观点：2027 年主线转向电力与能靠 AI 赚钱的应用方；电力中认为 Vistra（VST）比 Constellation（CEG）便宜；光互连选 Coherent（COHR）、避开 Marvell（MRVL），理由是 Marvell 并购风险（助手括注为 MRVL 全股收购 Lumentum 的摊薄与审批不确定性）；认为 PLTR、SNOW 估值过高；网络安全赛道看好但因估值透支给 Sell。标签还含 MU、SK 海力士、TSM、AVGO、HPE、BE 等。均为作者观点转述，正文未读到，不补写。用户此后未回复。〔引用：`memory/episodes/2026-12-26-transcript-catchup.md` 主题 B〕
