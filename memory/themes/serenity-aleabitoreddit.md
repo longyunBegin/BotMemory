@@ -931,3 +931,7 @@ Serenity 自己抓的最重要更新：**Innolight 渠道核实明确 70–200mW
 ## 2026-12-24 日记精编（Muse；SIVE 每日拉取失败）
 
 - (2026-12-24，Muse) **Serenity SIVE 每日更新未完成**：FxEmbed 第一页持续 404，拉取未完成、无法确认是否有新帖；存档保持 283 条未丢失，README 日期更新已推送至 `longyunBegin/serenity-sive-posts` main（`ffea398`）。新帖是否遗漏待接口恢复后补拉核对，不得读作「当日无新帖」。〔引用：`memory/agents/muse/2026-12-24.md`〕
+
+## 2026-12-24 按月订阅（Muse）
+
+- (2026-12-24，Muse) Apple 收据显示用户已订阅 @aleabitoreddit 按月订阅，HK$7.90/月，2027-01-25 续期。〔引用：`memory/agents/muse/2026-12-25.md`〕

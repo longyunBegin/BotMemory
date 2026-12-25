@@ -12,3 +12,15 @@
 - (2026-12-24，Muse) 《吃透 Stripe 深度专栏》结构：主干 0–10 章 + 动态规则基准表 + EXP-01~08 沙盒实测，动静分离（主干讲机制、动态表记会变的规则参数、实测留脱敏证据），要求可持续迭代、GitHub 公开。〔引用：`memory/agents/muse/2026-12-24.md`〕
 - (2026-12-24，Muse) 公开库 `longyunBegin/stripe-playbook` 已建并首发推送（main `14ab5d5`，43 个文件，含助理补的标准 README：产品作用、安装、怎么使用）；`.env`（仅测试密钥）经 `.gitignore` 排除、全仓密钥扫描干净。Mac 原文件夹已同步回 `.git` + README + `.gitignore` 成为工作副本（git status 干净、remote 已设），云端另有同步克隆。〔引用：同上〕
 - (2026-12-24，Muse) 迭代推送约定：云端走 GitHub API 推送脚本（git 协议推送在本环境不可用），中文文件名须带 `core.quotepath=false` 的环境变量配置；Mac 本机钥匙串 github.com 凭据经用户终端 dry-run 实测可用、Mac 可直连 push（全局 `credential.helper=osxkeychain` 已配），助理 SSH 会话读钥匙串被拒属正常会话锁。〔引用：同上〕
+
+## 2026-12-24 课外学习定调（12-25 补记）
+
+- (2026-12-24，Muse) 边界：Stripe/支付专家学习是课外学习，不得结合或使用 HAIPAY 内部消息、内部系统与数据作教材，只用公开资料与用户自己的课外项目。〔引用：`memory/agents/muse/2026-12-25.md`〕
+- (2026-12-24，Muse) 课程安排：助理排课程与对应验证产出、负责配合辅助指路；产出为助理完成的文档沉淀，先 Markdown、无全系列导航。审校标准：面向研发/财务/业务的内部技术文档体裁，剥离教学壳子，底层约束→Stripe 机制→异常路径与落地坑位，每篇至少 3 条 unhappy path，禁用 AI 味词与对仗句，规则落到对象/字段/阈值/动作，API 名保留英文，区分官方事实与反推。〔引用：同上〕
+- (2026-12-24，Muse) 沙盒 14 步核心业务实操已在用户亲自登录的 Test 模式跑完并生成带截图与流程图的独立图文文档（付款成功页截图因链接过期未取得）；第一天五课（交易生命周期、清算结算、拒付、费率、风控）只验收第 1 课，欠账为第 2 课复述、第 4 课计算题、第 3 课补答、时序图加复盘、测试卡三笔；六篇文档（00–05）已按审校标准返工。〔引用：同上〕
+
+## 2026-12-25 EXP-09 / EXP-10 实测
+
+- (2026-12-25，Muse) Connect 开通的责任确认条款覆盖真实模式交易，超出沙盒范围时停下引用原文、经用户明确授权后勾选；配置为 Marketplace、平台收款、嵌入式入驻、Express、平台承担负余额责任，未填个人身份或银行信息。〔引用：`memory/agents/muse/2026-12-25.md`〕
+- (2026-12-25，Muse) EXP-09 结论：新集成强制 Accounts v2；Destination 的 Transfer 转全额再以 Application Fee 收回抽佣，Separate 无抽佣对象只有差额；两模式拒付均只扣平台即时可用，Separate 拒付后 Transfer 仍可放款须自查 `charge.disputed`，Reversal 追回成功；`on_behalf_of` 变体未实测。第 8 章升 v1.0，仅剩第 0 章 v0.5。〔引用：同上〕
+- (2026-12-25，Muse) EXP-10 结论：试用 $0 Invoice 后首期扣款，Proration 按秒折算吻合，Smart Retries 多次后约 14 天订阅自动 canceled 而 Invoice 仍 open，Events `created` 为真实时间。EXP-09/EXP-10 随 `2ae2f4d` 推入 stripe-playbook 并同步 Mac 工作副本。〔引用：同上〕
