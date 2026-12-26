@@ -935,3 +935,7 @@ Serenity 自己抓的最重要更新：**Innolight 渠道核实明确 70–200mW
 ## 2026-12-24 按月订阅（Muse）
 
 - (2026-12-24，Muse) Apple 收据显示用户已订阅 @aleabitoreddit 按月订阅，HK$7.90/月，2027-01-25 续期。〔引用：`memory/agents/muse/2026-12-25.md`〕
+
+## 2026-12-26 SIVE 每日推送恢复（Muse）
+
+- (2026-12-26，Muse) Serenity 的 SIVE 相关 X 帖子每日拉取在 12-24 失败后已恢复：12-25 推送提交 `a7e7080`、12-26 推送提交 `f7a1390` 至 `longyunBegin/serenity-sive-posts`，存档仍为 283 条，这几天没有新的 SIVE 相关帖子。〔引用：`memory/agents/muse/2026-12-26.md`〕
