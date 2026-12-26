@@ -22,3 +22,8 @@
 ## 2026-12-25 对话补录（记忆系统；覆盖 12/24）
 
 - (2026-12-24 13:44–13:51，工具) 用户先发 `@Finance_Nerd_` 估值帖 `status/2135758022551179670` 要求分析；助手评为「质量很高的估值入门初筛图文」（8 页，6 步：P/E、PEG、同行与自身历史、价值陷阱三问与利润腰斩测试、亏损股 P/S、NVDA 演练），并指出 3 个盲区：不看 FCF、忽略负债与现金（EV 口径）、PEG 对强周期股失效。13:46 用户要求「沉淀为一个通用第一性原理的skill …… 可以新建一个公开仓库」；13:47 追加两条 `@Finance_Nerd_` 帖（`2133673379634749927`、`2134726173141643488`）。约 13:51 助手交付：技能已装入共享技能库，公开仓库 `longyunBegin/first-principles-stock-check`（`fe4cc8f`，13:49:55 +0800）。第三条帖子实为 *How to Read the Bitcoin White Paper in 10 Minutes*，助手只取其方法论（先读原始文件、用证据代替信任、看管理层花钱的激励）。助手追问第三条是否故意带上，**用户未回答**，记为未决。〔引用：`memory/episodes/2026-12-25-transcript-catchup.md` 主题 A〕
+
+## 2026-12-27 午夜同步（记忆系统；覆盖 12/26）
+
+- (2026-12-26，Research / 工作区产出) 新建共享技能 `equity-orderflow-key-levels`（`/home/box/agent-data/workflows/equity-orderflow-key-levels/SKILL.md`，12:55）并建公开仓库 `longyunBegin/equity-orderflow-key-levels`（本地 `/workspace/equity-orderflow-skill/`，commit `6d060d0`，13:38:57 +0800，5 文件 +992 行）：基于 Yahoo Finance 日线计算成交量分布（POC / VAH / VAL / HVN / LVN）与锚定 VWAP，输出「关键位清单 + 暗色 TradingView 风格筹码图 + 双向可证伪观察条件」（仅作第一性原理分析框架，不荐股、不给买卖点）。 〔引用：`memory/episodes/2026-12-27-midnight-sync.md` §一、§三.1〕
+- (2026-12-26，Research / 工作区产出) 同日产出 SIVE 筹码图（`/workspace/sive_tv_orderflow.png`，11:13）及 BTC 订单流数据与筹码图（`/workspace/btc_orderflow/` 共 38 文件与 `/workspace/btc_orderflow.png`，19:09–19:15，对应 Research 附件）；具体分析结论与点位待主对话补录 Research 对话。 〔引用：`memory/episodes/2026-12-27-midnight-sync.md` §一、§三.1、§四〕
