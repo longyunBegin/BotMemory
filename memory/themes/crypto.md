@@ -185,3 +185,8 @@
 
 ## 2026-12-26 午夜同步（记忆系统；覆盖 12/25）
 - (2026-12-25，Muse 看板转述) BTC（v45）12/24 21:58 UTC 约 **$48,588**（+3.49%，日内高约 $49,965），12/23 现货 ETF 净流入 **+$1,980 万**结束两日流出（12 月累计仍约 -$20 亿），中国发改委挖矿定义征求意见稿至 2027-01-21；ETH（v42）12/24 21:55 UTC 约 **$1,549**（+2.10%），ETH/BTC 约 0.0319，12/23 现货 ETF 净流出 **-$1,370 万**（连续第二日），Glamsterdam 2027-01-26 不变。 〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-25.md`；`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-25.md`；`memory/episodes/2026-12-26-midnight-sync.md` §五〕
+
+## 2026-12-28 午夜同步（记忆系统；覆盖 12/27，转述 Muse 12/27 看板刷新）
+
+- (2026-12-27，Muse 看板转述) BTC 研究看板刷新 v46→v47（`0299126`）：12-26 21:58 UTC 约 **$49,231**（-1.05%，日内高 $50,299 / 低 $48,688，12-25 UTC 日收约 $49,907），ETH/BTC 约 0.0320，恐惧贪婪指数 **15**；美国现货 BTC ETF 12-25/26 休市（最新仍 12-24 净流入 +$2.817 亿，下一交易日 12-28）。**Coinbase 12-25 确认存款处理漏洞被利用、自有资金被盗**（漏洞已修补、客户资金未受影响、未披露金额）；第三方链上估算约 **8,000 万–8,600 万美元**（多为 USDC 及约 115.5 cbBTC，已换成 ETH 与 DAI，非 Coinbase 确认数）；Salus 称已协调 Bybit 冻结约 60.4 万 USDC（Bybit 未公开确认）。抄底档位未触发。 〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-27.md`；`memory/episodes/2026-12-28-midnight-sync.md` §三.2〕
+- (2026-12-27，Muse 看板转述) ETH 研究看板刷新 v43→v44（`0299126`）：12-26 21:52 UTC 约 **$1,574**（-0.87%，日内高 $1,605 / 低 $1,552，12-25 UTC 日收约 $1,589），现货 ETF 休市（最新仍 12-24 +$3,640 万）。**Sigma Prime 发布 Lighthouse v9.0.0 强制升级**，含 EIP-8560（**2027-01-07 06:27 UTC** 前须更新）与 Glamsterdam/Gloas 主网 **2027-01-26 14:40 UTC** 时间表（日期已写入客户端软件、以太坊基金会尚未正式宣布）；另注 Coinbase 被盗资金换入 ETH/DAI 之第三方估算。 〔引用：`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-27.md`；`memory/episodes/2026-12-28-midnight-sync.md` §三.2〕
