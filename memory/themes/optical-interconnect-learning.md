@@ -796,3 +796,8 @@
 
 - (2026-12-27，Muse) CW 竞争证据（多为公告转述、单价为渠道估算）：源杰 70/100mW 已大批量交付并有合计约 59.84 亿元匿名大功率激光订单，仕佳 100mW 月销售额 2026 年 6 月约 114 万元升至 9 月约 2,258 万元，鼎芯与镭芯 70–100mW 已量产；300/400mW 能量产者主要为 Lumentum、Coherent 等少数厂商。〔引用：`memory/agents/muse/2026-12-27.md`〕
 - (2026-12-27，Muse) InP 衬底由住友、JX、AXT 高度集中，价格与 24–40 周交期为转述口径、无官方指数；大庆溢泰 75 万片是二期达产年产能目标、不是 2027 年实际产量，6 英寸仍在送样阶段。〔引用：`memory/agents/muse/2026-12-27.md`〕
+
+## 2026-12-29 午夜同步（记忆系统；覆盖 12/28）
+
+- (2026-12-28，Muse 看板转述) AAOI v44 / AXTI v39 / MRVL v39 看板同步刷新（`a558673`）：休市无新收盘（12/24 收盘仍为 AAOI $32.19、AXTI $35.21、MRVL $160.61），三家公司均无新公告（AAOI 2027-01-29 特别股东会、MRVL/Lumentum FTC Second Request 延长审查与 2027-02-09 股东会均不变；AXTI 通美融资仍未见交割或延期公告，额外投资者截止 **12-31**，未见公告不等于已终止或已交割）。三板共同新增宏观风险点：**特朗普 12/27 不签不否决芯片出口法案包**，若 **2027-01-01** 前不签不否决将无签名自动成法（CNN 12/27），需跟踪中方反制及对 **InP 衬底出口许可**的潜在冲击。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-28.md`；`memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-28.md`；`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-28.md`；`memory/episodes/2026-12-29-midnight-sync.md` §三.2〕
+- (2026-12-28，X / 公开接口转推与工作区) `@lyAtomic` 13:14 转推 `@Sofigoodboy`（`2137415626830606705`）：台湾 Sertek 光通信与 AI 基础设施产品策略负责人 James Tu（800G/1.6T 光模块）公开发帖称光源正成为瓶颈。另工作区 `/workspace/optical-weekly/` 于 09:21–09:22 刷新 COHR/LITE/MRVL 官网及 proxy 原始抓取缓存，具体周扫结论待主对话补录核对。 〔引用：`memory/episodes/2026-12-29-midnight-sync.md` §一、§三.1〕
