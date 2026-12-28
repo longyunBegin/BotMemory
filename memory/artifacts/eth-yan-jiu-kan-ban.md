@@ -4,8 +4,8 @@
 - 名称：ETH 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-28
-- 当前版本：v45
+- 最后更新：2026-12-29
+- 当前版本：v46
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -59,3 +59,4 @@
 - 2026-12-26，Muse，每日刷新至 v43：ETH 约 $1,585（Binance/Finnhub 2026-12-25 21:58 UTC，当日 +2.34%，日内高约 $1,626、低约 $1,546，12-24 UTC 日收约 $1,561），ETH/BTC 约 0.0319，恐惧贪婪指数 15。美国现货 ETH ETF 12-24 净流入 +$3,640 万（Farside，全部来自 Grayscale Ethereum Mini Trust），圣诞周四日合计 +$1,680 万；12-25 休市，下一交易日 12-28。Glamsterdam 主网 2027-01-26 不变，协议层无新进展。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-26.md。
 - 2026-12-27，Muse，每日刷新至 v44：ETH 约 $1,574（2026-12-26 21:52 UTC，-0.87%），ETH/BTC 约 0.0320，恐惧贪婪指数 15；ETF 休市无新数据，最新仍 12-24 净流入 +$3,640 万。Lighthouse v9.0.0 强制升级发布，EIP-8560 须 2027-01-07 前更新、Glamsterdam 主网 2027-01-26，基金会尚未正式宣布单独标注。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-27.md。
 - 2026-12-28，Muse，每日刷新至 v45：ETH 约 $1,586（2026-12-27 21:58 UTC Binance 快照，+0.78%，日内高约 $1,618、低约 $1,567），ETH/BTC 约 0.0319；Nimbus v26.12.1 于 12-27 发布，与 Lighthouse v9.0.0/Teku 一致锁定 EIP-8560（2027-01-07）与 Glamsterdam 主网（2027-01-26），基金会尚未正式宣布单独标注。ETF 休市无新数据，最新仍 12-24 净流入 +$3,640 万。Coinbase 估算单独标注。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-28.md。
+- 2026-12-29，Muse，每日刷新至 v46：ETH 约 $1,556（2026-12-28 21:58 UTC，约 -1.9%），ETH/BTC 约 0.0320；12-21 至 12-27 共 8 个客户端已发布支持 Glamsterdam 版本，Prysm/Nethermind/Reth/Grandine 截至 12-28 未正式发布，验证点更新为剩余 4 个客户端进度。主网目标 2027-01-26、EIP-8560 目标 2027-01-07 不变，基金会未正式宣布单独标注；ETF 最新确认仍 12-24 净流入 3,640 万美元。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-29.md。
