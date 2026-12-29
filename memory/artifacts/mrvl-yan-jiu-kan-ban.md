@@ -4,8 +4,8 @@
 - 名称：MRVL 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-29
-- 当前版本：v40
+- 最后更新：2026-12-30
+- 当前版本：v41
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -54,3 +54,4 @@
 - 2026-12-27，Muse，每日刷新至 v38：MRVL 休市无新收盘，最新收盘仍 2026-12-24 的 $160.61（-2.41%）；MRVL/Lumentum 无新披露，股东会 2027-02-09。芯片出口法案包截至 12-26 报道仍未签署（期限 2027-01-01），标注背景风险。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-27.md。
 - 2026-12-28，Muse，每日刷新至 v39：MRVL 休市无新收盘，最新收盘仍 2026-12-24 的 $160.61（-2.41%）；MRVL/Lumentum 无新披露，FTC Second Request 后审查延长、股东会 2027-02-09 不变。特朗普 12-27 不签不否决芯片出口法案包，若 2027-01-01 前不签不否决将无签名自动成法（CNN 12-27）。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-28.md。
 - 2026-12-29，Muse，每日刷新至 v40：MRVL $161.91（2026-12-28 收盘，约 +0.8%）；MRVL/Lumentum 无新披露，股东会 2027-02-09、FTC Second Request（12-21）、交割目标 2027 年底前、监管终止费 32 亿美元不变，模型未改。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-29.md。
+- 2026-12-30，Muse，每日刷新至 v41：MRVL 2026-12-29 收盘 $159.62（约 -1.4%，前收 $161.91），Lumentum 隐含对价按 4.500 换股比约 $718/股。MRVL/Lumentum 无新披露，股东会 2027-02-09 与 FTC 延长审查不变。 详见 memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-30.md。
