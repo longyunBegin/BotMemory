@@ -961,3 +961,7 @@ Serenity 自己抓的最重要更新：**Innolight 渠道核实明确 70–200mW
 ## 2026-12-31 对话补录（记忆系统；覆盖 12/30）
 
 - (2026-12-30 23:28–23:30，Research) 用户就 Serenity 12/30 20:06 +08 的帖子（`2138245236954448308`）所附截图追问出处及是否提到 SIVE。Research 定位截图出自华福证券 2026-12-27 磷化铟行业研报；Serenity 长帖原文称 4 英寸 InP 衬底报价一周 +52.8%（12/18 ¥7,200 → 12/25 ¥11,000，11/20 ¥7,125），3 英寸同周 +25.3%，来源 SMM，并写「$SIVE was also getting discussed alongside Yuanjie … probably because they're coming online with so much merchant laser capacity」。Research 确认截图本身没有 SIVE。均为第三方转述。〔引用：`memory/episodes/2026-12-31-transcript-catchup.md` §三〕
+
+## 2026-12-30 午夜同步（Muse；覆盖 12/30）
+- (2026-12-30，Muse) 用户发 Serenity 电源模块帖请讲解：她以新雷能文件推 2027 年电源模块需求 **750 万只** vs 其 2026 年底产能 **330 万只**、缺口 **56%**（能否外推大厂她明说待核），点名 VICR/MPWR/ADI/可能 AEIS；上游近芯片 burn-in 需 12.5 倍机台、30.5 倍投入且合格供应商极少，点名多为私有 Acroview/Guanjia，及 Chroma、Micro Silicon Electronics；光互连仍最有意思，2027 年展开太空至物理 AI。数字为帖子转述、未独立核新雷能原文，用户未采纳为观察名单。〔引用：`memory/agents/muse/2026-12-30.md`〕
+- (2026-12-30，Muse) Serenity SIVE 存档连续两天 FxEmbed 404 后经用户要求重试恢复：存档 **286→289 条**，新增 3 条覆盖至 2026-12-29，提交 `13e32ca` 已推 longyunBegin/serenity-sive-posts；12-26 后是否有新帖未确认状态解除。〔引用：`memory/agents/muse/2026-12-30.md`〕
