@@ -4,8 +4,8 @@
 - 名称：ETH 研究看板
 - kind：web_static
 - 创建日：2026-11-15
-- 最后更新：2026-12-30
-- 当前版本：v47
+- 最后更新：2026-12-31
+- 当前版本：v48
 - 最后编辑者：Muse
 
 ## 当前状态
@@ -61,3 +61,4 @@
 - 2026-12-28，Muse，每日刷新至 v45：ETH 约 $1,586（2026-12-27 21:58 UTC Binance 快照，+0.78%，日内高约 $1,618、低约 $1,567），ETH/BTC 约 0.0319；Nimbus v26.12.1 于 12-27 发布，与 Lighthouse v9.0.0/Teku 一致锁定 EIP-8560（2027-01-07）与 Glamsterdam 主网（2027-01-26），基金会尚未正式宣布单独标注。ETF 休市无新数据，最新仍 12-24 净流入 +$3,640 万。Coinbase 估算单独标注。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-28.md。
 - 2026-12-29，Muse，每日刷新至 v46：ETH 约 $1,556（2026-12-28 21:58 UTC，约 -1.9%），ETH/BTC 约 0.0320；12-21 至 12-27 共 8 个客户端已发布支持 Glamsterdam 版本，Prysm/Nethermind/Reth/Grandine 截至 12-28 未正式发布，验证点更新为剩余 4 个客户端进度。主网目标 2027-01-26、EIP-8560 目标 2027-01-07 不变，基金会未正式宣布单独标注；ETF 最新确认仍 12-24 净流入 3,640 万美元。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-29.md。
 - 2026-12-30，Muse，每日刷新至 v47：ETH 约 $1,540（2026-12-29 21:55 UTC，约 -1.0%，低约 $1,524），ETH/BTC 约 0.0320。质押退出队列 12-28 约 1,151,465 ETH（等待约 21 天）、进入约 97,809 ETH，退出不等于确认卖出。美国现货 ETH ETF 12-28 约净流出 970 万美元，标注初步未完全确认。新增 orb-devnet-1 与 EIP-8585/8586 合入记录；Glamsterdam 2027-01-26 不变。 详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-30.md。
+- 2026-12-31，Muse，v48 每日刷新：ETH 约 $1,567（2026-12-30 21:55 UTC，约 +1.8%），ETH/BTC 约 0.0322。美国现货 ETH ETF 12-29 净流出约 2,000 万美元；美联储纪要偏鹰；21Shares 关停含 ETH 质押产品；EIP-8394 合入 Izar 规范，Glamsterdam 2027-01-26 不变。详见 memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-31.md。
