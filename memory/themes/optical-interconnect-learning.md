@@ -818,3 +818,9 @@
 
 - (2026-12-29 15:53，Research，用户从手机) 用户发来 Counterpoint Research 链接，助手拆解当天发布的付费报告摘要《The $Trillion Bottleneck: Optics :: Laser Wall Blocks the Light》：核心判断是 AI 光互连的「激光墙」卡在「能否通过认证并大规模交货（产能）」，不是「能否做出来（能力）」。7 个维度评估 27 家供应商：制造控制最高评级 11 家，产能最高评级仅 2 家，公开的一家是 Lumentum（CEO 称产能售罄至 2029 年初），另一家未披露。三类：老牌大厂（Lumentum、Coherent、三菱电机、住友电工）、中国挑战者（源杰、三安）、新入局与新兴路线（ST、Scintil、Xscape、Avicena）。〔引用：Research pos 4259、4269；`memory/episodes/2026-12-30-transcript-catchup.md` 第三节〕
 - (2026-12-29，Research 背景与观察点) 助手列为背景：Marvell 1,150 亿美元全股票收购 Lumentum（11/2 宣布，1 股 LITE 换 4.5 股 MRVL；12/21 FTC 二次审查，尚需中国反垄断审批；Rosenblatt 估算成单概率约 55%–60%，机构估算）；ST 12/16 获 AWS 多年期非独家采购协议，授权或收购 Almae 的 InP 激光技术，计划两年内在 Tours 投超 2.5 亿美元扩产，AWS 获最多 1,360 万股 ST 认股权证，ST 预计 2028 年实质放量。机制：InP 衬底→外延→前道→后道测试→封装，扩产周期 18–24 个月以上。可证伪观察点：2027 年客户端认证与良率兑现；上游 InP 衬底供给（助手称多家机构点名中国磷化铟出口审批变慢，机构说法、未核实）。〔引用：Research pos 4269〕
+
+## 2026-12-31 午夜同步（记忆系统；覆盖 12/30，转述 Muse 看板 `492e20d`）
+
+- (2026-12-30，Muse 看板 AAOI v46) AAOI 12/29 收 **$30.82**（-3.23%，前收 $31.85）；公司无新公告，2027-01-29 特别股东会与 5.5 亿美元增发计划不变，2027-02-25 前后财报预期为数据商预估、未官宣，Capstone DC 的 FCC Covered List 预测保持未核实单独标注。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-30.md`；`memory/episodes/2026-12-31-midnight-sync.md` §三.3〕
+- (2026-12-30，Muse 看板 AXTI v41) AXTI 12/29 收 **$32.82**（约 -3.2%，前收 $33.90）；通美融资仍未见交割或延期公告（额外投资者截止 **12-31**，未见公告不等于已终止或已交割），Capstone DC 预测保持未核实标注。 〔引用：`memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-30.md`；`memory/episodes/2026-12-31-midnight-sync.md` §三.3〕
+- (2026-12-30，Muse 看板 MRVL v41) MRVL 12/29 收 **$159.62**（约 -1.4%，前收 $161.91），Lumentum 按 4.500 换股比隐含对价约 **$718/股**；双方无新披露，股东会 2027-02-09 与 FTC 延长审查不变。 〔引用：`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-30.md`；`memory/episodes/2026-12-31-midnight-sync.md` §三.3〕
