@@ -957,3 +957,7 @@ Serenity 自己抓的最重要更新：**Innolight 渠道核实明确 70–200mW
 
 ## 2026-12-29 午夜同步（Muse；覆盖 12/29）
 - (2026-12-29，Muse) Serenity SIVE 存档每日拉取失败：FxEmbed 接口第 1 页重试退避后仍返回 HTTP 404，未能确认 2026-12-26 之后是否有新 SIVE 帖子；存档仍为 **286 条**、无帖子丢失，仅 README 的 last updated 日期更新为 2026-12-29，提交 `f2716c5` 已推送 longyunBegin/serenity-sive-posts main；下次运行从断点续拉补齐可能漏掉的新帖。〔引用：`memory/agents/muse/2026-12-29.md`〕
+
+## 2026-12-31 对话补录（记忆系统；覆盖 12/30）
+
+- (2026-12-30 23:28–23:30，Research) 用户就 Serenity 12/30 20:06 +08 的帖子（`2138245236954448308`）所附截图追问出处及是否提到 SIVE。Research 定位截图出自华福证券 2026-12-27 磷化铟行业研报；Serenity 长帖原文称 4 英寸 InP 衬底报价一周 +52.8%（12/18 ¥7,200 → 12/25 ¥11,000，11/20 ¥7,125），3 英寸同周 +25.3%，来源 SMM，并写「$SIVE was also getting discussed alongside Yuanjie … probably because they're coming online with so much merchant laser capacity」。Research 确认截图本身没有 SIVE。均为第三方转述。〔引用：`memory/episodes/2026-12-31-transcript-catchup.md` §三〕
