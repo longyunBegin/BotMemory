@@ -155,3 +155,8 @@
 ## 2027-01-01 午夜同步（记忆系统；覆盖 2026-12-31）
 
 - (2026-12-31，记忆系统) `NVDA & Semiconductor Market Alert (X Chat)` 持续巡检：最新快照 `2027-01-01 00:07:13 +08`（CNBC 12/31 盘中 `2026-12-31T16:07:05Z`）报 **$135.01**（**-1.21%** vs 12/30 收盘 **$136.67**，日内 $134.82–$136.64），`price_alerts` 与 `earnings_alerts` 均为空，未触发 5% 单日告警，无新财报或指引（基线仍为 `2026-11-17` SEC 8-K item 2.02，`0001045810-26-000088`）。 〔引用：`/workspace/nvda-monitor/state.json`；`memory/episodes/2027-01-01-midnight-sync.md` §三.2〕
+
+
+## 2027-01-01 对话补录（记忆系统；覆盖 2026-12-31）
+
+- (2026-12-31，记忆系统例程) `NVDA & Semiconductor Market Alert (X Chat)` 在 12/31 共巡检 20 次：00:04–07:38 共 16 次，22:05–23:34 共 4 次，全部无告警。07:38 保存脚本先抛错，修复后保存：已审新闻改为紧凑哈希（约 7 KB，原约 65 KB），保留此前已审条目；该轮记录 NVDA 12/30 常规盘收 **$136.67**（-2.46% vs $140.11），盘后 **$136.12**（-2.85%），无新财报或指引。22:05 一轮把 Google News 转来的未核实 TradingView「Key facts」标题（NVIDIA expects 75% growth; China chip sales hit $2.4B; margin outlook 71% to 72%）判定为不能证明新的财报或指引，未告警。12/31 记忆系统主对话无用户消息。〔引用：`memory/episodes/2027-01-01-transcript-catchup.md` §四〕
