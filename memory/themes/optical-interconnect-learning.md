@@ -824,3 +824,9 @@
 - (2026-12-30，Muse 看板 AAOI v46) AAOI 12/29 收 **$30.82**（-3.23%，前收 $31.85）；公司无新公告，2027-01-29 特别股东会与 5.5 亿美元增发计划不变，2027-02-25 前后财报预期为数据商预估、未官宣，Capstone DC 的 FCC Covered List 预测保持未核实单独标注。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-30.md`；`memory/episodes/2026-12-31-midnight-sync.md` §三.3〕
 - (2026-12-30，Muse 看板 AXTI v41) AXTI 12/29 收 **$32.82**（约 -3.2%，前收 $33.90）；通美融资仍未见交割或延期公告（额外投资者截止 **12-31**，未见公告不等于已终止或已交割），Capstone DC 预测保持未核实标注。 〔引用：`memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-30.md`；`memory/episodes/2026-12-31-midnight-sync.md` §三.3〕
 - (2026-12-30，Muse 看板 MRVL v41) MRVL 12/29 收 **$159.62**（约 -1.4%，前收 $161.91），Lumentum 按 4.500 换股比隐含对价约 **$718/股**；双方无新披露，股东会 2027-02-09 与 FTC 延长审查不变。 〔引用：`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-30.md`；`memory/episodes/2026-12-31-midnight-sync.md` §三.3〕
+
+## 2027-01-01 午夜同步（记忆系统；覆盖 2026-12-31，转述 Muse 看板 `363d757`）
+
+- (2026-12-31，Muse 看板 AAOI v47) AAOI 12/30 收 **$30.10**（约 -2.3%）；公司无新披露，2027-01-29 特别股东会不变；上海证券报经 TIKR 转述的光模块 DSP 短缺涨价（1.6T +25%–30%、800G +10%）单独标注未核实、非公司数据。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
+- (2026-12-31，Muse 看板 AXTI v42) AXTI 12/30 收 **$32.31**（约 -1.6%）；公司无新披露，通美融资仍未见交割或延期公告，额外投资者截止日为 **2026-12-31**，未见公告不等于已终止或已交割。 〔引用：`memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
+- (2026-12-31，Muse 看板 MRVL v42) MRVL 12/30 收 **$157.96**（约 -1.0%），Lumentum 隐含对价约 **$711/股**；公司无新披露，股东会 2027-02-09 与 FTC 延长审查不变；DSP 短缺涨价与份额说法单独标注未核实。 〔引用：`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
