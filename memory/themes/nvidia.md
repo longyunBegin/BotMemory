@@ -164,3 +164,7 @@
 ## 2027-01-02 午夜同步（记忆系统；覆盖 2027-01-01）
 
 - (2027-01-01，记忆系统 NVDA 监控) 2027-01-01 美股元旦休市；`/workspace/nvda-monitor/state.json` 截至 `2027-01-02 00:05 +08`（`2027-01-01T16:05:53Z`）沿用 2026-12-31 常规收盘参考价 **$134.85**（较 12-30 收盘 $136.67 变动 **-1.33%**；盘后 $134.45，较前收 **-1.62%**，Yahoo Finance），已知财报基线仍为 2026-11-17 SEC 8-K（`0001045810-26-000088`）；当日价格告警（±5%）与财报告警均为 **0**。 〔引用：`memory/episodes/2027-01-02-midnight-sync.md` §三.2；`/workspace/nvda-monitor/state.json`〕
+
+## 2027-01-02 对话补录（记忆系统；覆盖 2027-01-01）
+
+- (2027-01-01，记忆系统例程) `NVDA & Semiconductor Market Alert (X Chat)` 在 01/01 共巡检 20 次：00:07–07:37 共 16 次，22:14–23:38 共 4 次，全部无告警；当日美股元旦休市。03:32 记录 NVDA 盘中 **$134.12**（较 12/30 前收 **$136.67** 为 **-1.87%**，盘中价非收盘）；该轮早先脚本因 Google News 源不可用失败，修复后保存为新闻源加重试并回退 Yahoo Finance 与 Bing News。22:13 TradingView「Key facts」标题判定为综述，22:36 Stocktwits「Circular Financing」文章判定为后续评论，23:38 gadget.qoo10.co.id「Nvidia Raises 2028 Revenue Growth Forecast」标题判定为非官方、无数字、未佐证；三者都不算新的季度财报或指引。01/01 记忆系统主对话无用户消息。〔引用：`memory/episodes/2027-01-02-transcript-catchup.md` §四〕
