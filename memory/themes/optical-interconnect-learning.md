@@ -830,3 +830,9 @@
 - (2026-12-31，Muse 看板 AAOI v47) AAOI 12/30 收 **$30.10**（约 -2.3%）；公司无新披露，2027-01-29 特别股东会不变；上海证券报经 TIKR 转述的光模块 DSP 短缺涨价（1.6T +25%–30%、800G +10%）单独标注未核实、非公司数据。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
 - (2026-12-31，Muse 看板 AXTI v42) AXTI 12/30 收 **$32.31**（约 -1.6%）；公司无新披露，通美融资仍未见交割或延期公告，额外投资者截止日为 **2026-12-31**，未见公告不等于已终止或已交割。 〔引用：`memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
 - (2026-12-31，Muse 看板 MRVL v42) MRVL 12/30 收 **$157.96**（约 -1.0%），Lumentum 隐含对价约 **$711/股**；公司无新披露，股东会 2027-02-09 与 FTC 延长审查不变；DSP 短缺涨价与份额说法单独标注未核实。 〔引用：`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
+
+## 2027-01-02 午夜同步（记忆系统；覆盖 2027-01-01，转述 Muse 看板 `e6ebaba`）
+
+- (2027-01-01，Muse 看板 AAOI v48) AAOI 12/31 收 **$29.13**（约 -3.2%，续创收盘新低）；最新 SEC 文件仍为 12-21 DEF 14A，特别股东会 2027-01-29 不变；美国《出口管制现代化法案》（S.6088）2027-01-01 无签名自动成法（Blackwell 级对华禁售入法、覆盖芯片逐笔许可、单起民事罚则上限 120 万美元、BIS 约 2027-03-02 前出台云访问许可规则），验证点更新为中方反制是否落到稀土/InP 与 1 月 10 日前稀土续暂停公告；TrendForce 1.6T DSP 短缺标注第三方转述、非公司确认。 〔引用：`memory/agents/muse/artifact-aaoi-yan-jiu-kan-ban-2027-01-01.md`；`memory/episodes/2027-01-02-midnight-sync.md` §三.3〕
+- (2027-01-01，Muse 看板 AXTI v43) AXTI 12/31 收 **$30.65**（约 -5.1%）；通美融资领投方最低额（12-20）与额外/指定投资者（12-31）**两个截止日均已过**，仍未见交割、延期或终止公告，SEC 最新文件仍为 10 月协议（未见不等于已终止或已交割，待公司披露）；S.6088 自动成法及稀土/InP 反制验证点同上。 〔引用：`memory/agents/muse/artifact-axti-yan-jiu-kan-ban-2027-01-01.md`；`memory/episodes/2027-01-02-midnight-sync.md` §三.3〕
+- (2027-01-01，Muse 看板 MRVL v43) MRVL 12/31 收 **$155.54**（约 -1.5%），Lumentum 隐含对价约 **$700/股**；股东会 2027-02-09、FTC Second Request、监管终止费 32 亿美元不变；S.6088 自动成法及 TrendForce 1.6T DSP 未核实标注同上（页面页脚版本 v40 与登记版本 v43 口径不一致）。 〔引用：`memory/agents/muse/artifact-mrvl-yan-jiu-kan-ban-2027-01-01.md`；`memory/episodes/2027-01-02-midnight-sync.md` §三.3〕

@@ -213,3 +213,8 @@
 
 - (2026-12-31，Muse 看板 BTC v51) BTC 12/30 21:55 UTC 约 **$48,726**（约 +1.3%）；美国现货 BTC ETF 12-29 净流出约 **1,270 万美元**，终结连续三日流入；美联储 12-30 纪要偏鹰，几乎所有官员认为 2027 年进一步加息大概率合适，2027-01-26/27 再加息概率约 **85%**（CME 经 AP 转述）；21Shares 将于 2027 年 1 月关停 9 只美国加密 ETF；同日修正两处旧口径段落。 〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
 - (2026-12-31，Muse 看板 ETH v48) ETH 12/30 21:55 UTC 约 **$1,567**（约 +1.8%），ETH/BTC 约 **0.0322**；美国现货 ETH ETF 12-29 净流出约 **2,000 万美元**；美联储纪要偏鹰；21Shares 关停含 ETH 质押产品；EIP-8394 合入 Izar 规范，Glamsterdam 2027-01-26 不变。 〔引用：`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2026-12-31.md`；`memory/episodes/2027-01-01-midnight-sync.md` §三.3〕
+
+## 2027-01-02 午夜同步（记忆系统；覆盖 2027-01-01，转述 Muse 看板 `e6ebaba`）
+
+- (2027-01-01，Muse 看板 BTC v52) BTC 12/31 21:58 UTC 约 **$49,447**（约 +1.2%，盘中曾冲破 $51,000 后回落；2026 年全年约跌 42%–45%）；美国现货 BTC ETF 12-30 净流入约 **5,320 万美元**（FBTC +5,670 万、IBIT -870 万，Farside），扭转 12-29 流出；12 月累计仍净流出约 15.1 亿美元，2026 年全年净流出约 72.6–73.4 亿美元（数据商口径差异）；CryptoQuant 2027 年展望单独标注机构预测、非事实。 〔引用：`memory/agents/muse/artifact-btc-yan-jiu-kan-ban-2027-01-01.md`；`memory/episodes/2027-01-02-midnight-sync.md` §三.3〕
+- (2027-01-01，Muse 看板 ETH v49) ETH 12/31 21:58 UTC 约 **$1,597**（约 +1.8%），ETH/BTC 约 **0.0323**；美国现货 ETH ETF 12-30 净流入约 **2,190 万美元**（ETHA +5,640 万、质押版 ETHB **-4,180 万**为其上市以来最大单日流出），结束连续两日流出但三日合计仍净流出约 780 万美元；Glamsterdam 2027-01-26 14:40 UTC、EIP-8560 2027-01-07 06:27 UTC 先行不变；Nethermind/Reth 正式版未发布按第三方汇总单独标注。 〔引用：`memory/agents/muse/artifact-eth-yan-jiu-kan-ban-2027-01-01.md`；`memory/episodes/2027-01-02-midnight-sync.md` §三.3〕
